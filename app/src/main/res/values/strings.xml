@@ -97,7 +97,6 @@
     <string name="tool_pdf">ساخت PDF از عکس</string>
     <string name="tool_lock">قفل / رمز فایل محلی</string>
     <string name="tool_notes">یادداشت امن محلی</string>
-    <string name="tool_qr">ساخت و اسکن QR متن/لینک</string>
     <string name="guide_title">راهنمای اتصال و نصب</string>
     <string name="history">تاریخچه</string>
     <string name="copy_address">کپی آدرس</string>
