@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background" android:layoutDirection="locale">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" android:background="@color/primary"
+        app:title="یادداشت امن" app:titleTextColor="@android:color/white"
+        app:navigationIcon="@drawable/ic_nav_back" app:navigationIconTint="@android:color/white" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="متن روی گوشی با PIN ذخیره می‌شود (بدون کلود)."
+            android:textColor="@color/text_secondary" android:textAlignment="viewStart" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:hint="PIN">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPin" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:layout_marginTop="8dp" android:hint="یادداشت">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etNote" android:layout_width="match_parent"
+                android:layout_height="match_parent" android:gravity="top|start"
+                android:inputType="textMultiLine" android:minLines="8" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="ذخیره رمزشده" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLoad" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="بارگذاری"
+            style="@style/Widget.Material3.Button.TonalButton" />
+    </LinearLayout>
+</LinearLayout>

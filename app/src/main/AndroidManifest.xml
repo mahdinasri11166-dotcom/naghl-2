@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES"
+        android:usesPermissionFlags="neverForLocation"
+        tools:targetApi="33" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name=".NaghlNowApp"
+        android:localeConfig="@xml/locales_config"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OfflineShare"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        tools:targetApi="35">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Receive shares from Gallery / Files -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.SendActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ui.ReceiveActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ui.MetadataCleanerActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ui.AboutActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".ui.SettingsActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:exported="false"
+            android:screenOrientation="fullSensor"
+            android:stateNotNeeded="true"
+            android:theme="@style/zxing_CaptureTheme"
+            android:windowSoftInputMode="stateAlwaysHidden"
+            tools:replace="android:screenOrientation" />
+
+        
+
+        
+        <activity android:name=".ui.OnboardingActivity" android:exported="false" />
+        <activity android:name=".ui.PrivacyActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.ConnectionGuideActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.ToolsActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.PdfMakerActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.FileLockActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.QrToolsActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.SecureNotesActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.HistoryActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+
+        <service
+            android:name=".network.TransferService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <service
+            android:name=".tile.ReceiveTileService"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher"
+            android:label="نقل نو — دریافت"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+    
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    
+        <activity android:name=".ui.PlannerActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.NotesListActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.StorageCleanerActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.SafeBoxActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.MusicPlayerActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.VideoPlayerActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.FilePreviewActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.MediaDownloadActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.UdpSendActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.UdpReceiveActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.FileManagerActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.DuplicatePhotosActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.VideoCompressActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.NearbyRadarActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.PdfToWordActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.LogViewerActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.TranslateActivity" android:exported="false" android:parentActivityName=".MainActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.LanSpeedActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <activity android:name=".ui.RemotePcActivity" android:exported="false" android:parentActivityName=".MainActivity" android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".ui.WeatherActivity" android:exported="false" android:parentActivityName=".MainActivity" />
+        <receiver android:name=".planner.ReminderReceiver" android:exported="false" />
+        <receiver android:name=".planner.BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+</application>
+
+</manifest>

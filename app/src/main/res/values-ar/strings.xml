@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نقل نو</string>
+    <string name="send_files">إرسال ملفات</string>
+    <string name="receive_files">استلام ملفات</string>
+    <string name="clean_metadata">تنظيف البيانات الوصفية</string>
+    <string name="settings">الإعدادات</string>
+    <string name="about">حول</string>
+    <string name="select_files">اختيار الملفات</string>
+    <string name="select_files_hint">اختر ملفات (ضغط مطوّل = مجلد)</string>
+    <string name="start_server">تشغيل الخادم</string>
+    <string name="stop_server">إيقاف الخادم</string>
+    <string name="waiting_for_connection">بانتظار الاتصال…</string>
+    <string name="connected">تم الاتصال</string>
+    <string name="transferring">جاري النقل…</string>
+    <string name="transfer_complete">اكتمل النقل</string>
+    <string name="hotspot_hint">نقل دون إنترنت عبر نقطة اتصال أو Wi‑Fi Direct — بلا حساب</string>
+    <string name="send_subtitle">إرسال بـ QR أو Wi-Fi Direct</string>
+    <string name="receive_subtitle">امسح QR أو ابحث عن الأجهزة</string>
+    <string name="metadata_subtitle">تنظيف يدوي للصور والصوت والفيديو</string>
+    <string name="settings_subtitle">اللغة والبيانات الوصفية والخيارات</string>
+    <string name="strip_metadata">حذف تلقائي للبيانات الوصفية</string>
+    <string name="compress_images">ضغط الصور عند الإرسال</string>
+    <string name="transfer_pin">رمز النقل (اختياري)</string>
+    <string name="transfer_pin_hint">رمز اختياري للنقل.
+
+• الملفات الصغيرة: AES‑256‑GCM
+• الكبيرة: AES‑CTR مع HMAC
+• شارك الرمز عبر قناة آمنة فقط
+• ٤ أحرف كحد أدنى؛ ٨ أفضل</string>
+    <string name="device_name">اسم الجهاز</string>
+    <string name="device_name_hint">مثلاً هاتف مهدي</string>
+    <string name="local_stats">إحصاءات محلية</string>
+    <string name="reset_stats">تصفير الإحصاءات</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="language">لغة التطبيق</string>
+    <string name="lang_fa">فارسی</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="privacy">الخصوصية</string>
+    <string name="device">الجهاز</string>
+    <string name="wifi_direct">Wi-Fi Direct</string>
+    <string name="scan_qr">مسح QR</string>
+    <string name="discover_nearby">البحث عن الأجهزة</string>
+    <string name="connect">اتصال</string>
+    <string name="download_all">تنزيل الكل</string>
+    <string name="cancel_download">إلغاء التنزيل</string>
+    <string name="permission_needed">لم تُمنح الأذونات المطلوبة</string>
+    <string name="team_credit">عمل من فريق تطوير نو</string>
+    <string name="developer_name">مهدي طريري</string>
+    <string name="developer_line">المطوّر: مهدي طريري</string>
+    <string name="why_title">لماذا نقل نو؟</string>
+    <string name="why_body">نقل الملفات لا يجب أن يعني إعلانات وتتبعاً وازدحاماً.
+
+نقل نو ينقل الملفات مباشرة بين الأجهزة على شبكتك المحلية — بلا سحابة وبلا حساب.
+
+يمكنك حذف البيانات الوصفية وتشفير الملفات عند الحاجة.
+
+خفيف وشفاف ومجاني.</string>
+    <string name="contact_email">راسل المطوّر</string>
+    <string name="developer_email">mahditariri@gmail.com</string>
+    <string name="about_body">نقل نو — نقل دون اتصال وأدوات خصوصية
+
+• نقطة اتصال و Wi‑Fi Direct و QR
+• حذف البيانات الوصفية
+• تشفير AES‑256 محلي
+• خزنة وملاحظات وأدوات مساعدة
+• بلا حساب وبلا إعلانات
+
+الرخصة: MIT</string>
+    <string name="strip_on">حذف البيانات الوصفية: تشغيل</string>
+    <string name="strip_off">حذف البيانات الوصفية: إيقاف — نقل فقط</string>
+    <string name="qr_hint">يمسح المستلم هذا الرمز</string>
+    <string name="server_address_hint">عنوان IP والمنفذ</string>
+    <string name="wifi_direct_devices">أجهزة Wi-Fi Direct</string>
+    <string name="stats_format">مُرسل: %1$s\nمستلم: %2$s\nعدد النقل: %3$d</string>
+    <string name="language_restart_hint">تُطبَّق اللغة بعد الحفظ</string>
+    <string name="tile_receive">نقل نو — استلام</string>
+    <string name="security_notes_title">ملاحظات التشفير</string>
+    <string name="security_notes_body">لا يخزّن نقل نو ملفاتك على سحابة.
+
+• ملفات صغيرة: AES‑256‑GCM
+• كبيرة: AES‑CTR + HMAC‑SHA256
+• اشتقاق المفتاح: PBKDF2 بـ ٢٠٠ ألف دورة
+• ملح وIV عشوائي لكل ملف
+• يُحفظ PIN الخزنة كتجزئة وليس نصاً
+• لا ترسل PIN في دردشة عامة</string>
+    <string name="pin_too_short">يجب أن يكون الرمز ٤ أحرف على الأقل</string>
+    <string name="tools">الأدوات</string>
+    <string name="tools_title">صندوق الأدوات</string>
+    <string name="tools_transfer">النقل</string>
+    <string name="tools_clean">التنظيف</string>
+    <string name="tools_security">الأمان</string>
+    <string name="tools_qr">QR</string>
+    <string name="tool_meta_batch">حذف البيانات الوصفية (فردي / دفعة)</string>
+    <string name="tool_pdf">PDF من الصور</string>
+    <string name="tool_lock">قفل / تشفير ملف محلي</string>
+    <string name="tool_notes">ملاحظات آمنة محلية</string>
+    <string name="tool_qr">إنشاء ومسح QR نص/رابط</string>
+    <string name="guide_title">دليل الاتصال والتثبيت</string>
+    <string name="history">السجل</string>
+    <string name="copy_address">نسخ العنوان</string>
+    <string name="save_qr">حفظ QR</string>
+    <string name="no_address">لا يوجد عنوان</string>
+    <string name="address_copied">تم نسخ العنوان</string>
+    <string name="pick_file_first">اختر ملفاً أولاً</string>
+    <string name="processing">جاري المعالجة…</string>
+    <string name="error_prefix">خطأ: %1$s</string>
+    <string name="no_space">لا توجد مساحة كافية</string>
+    <string name="pdf_title">PDF من الصور</string>
+    <string name="pdf_hint">اختر صوراً؛ يُنشأ PDF بمحرك أندرويد دون مكتبة خارجية.</string>
+    <string name="pdf_pick">اختيار الصور</string>
+    <string name="pdf_make">إنشاء PDF</string>
+    <string name="pdf_none">لم تُختر صور</string>
+    <string name="pdf_count">%1$d صورة</string>
+    <string name="pdf_done">PDF جاهز</string>
+    <string name="file_lock_title">قفل الملف</string>
+    <string name="file_lock_hint">شفّر ملفاً برمز محلي. يبقى على الجهاز.</string>
+    <string name="encrypt_save">تشفير وحفظ</string>
+    <string name="decrypt">فك التشفير</string>
+    <string name="pick_file">اختيار ملف</string>
+    <string name="no_file_selected">لم يُختر ملف</string>
+    <string name="notes_title">ملاحظات آمنة</string>
+    <string name="notes_hint">يُحفظ النص على الجهاز برمز (بلا سحابة).</string>
+    <string name="notes_save">حفظ مشفّر</string>
+    <string name="notes_load">تحميل</string>
+    <string name="qr_tools_title">أدوات QR</string>
+    <string name="qr_text_hint">نص أو رابط</string>
+    <string name="qr_make">إنشاء QR</string>
+    <string name="qr_scan">مسح QR</string>
+    <string name="default_download_folder">افتراضي: مجلد التطبيق</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_start">دخول التطبيق</string>
+    <string name="onboarding_title_1">مرحباً بك في نقل نو</string>
+    <string name="onboarding_body_1">انقل الملفات بين الهواتف دون إنترنت ودون حساب ودون سحابة.</string>
+    <string name="onboarding_title_2">الاتصال في ٣ خطوات</string>
+    <string name="onboarding_body_2">١) يشغّل المرسل نقطة الاتصال\n٢) ينضم المستلم إليها\n٣) امسح QR أو أدخل العنوان</string>
+    <string name="onboarding_title_3">الخصوصية</string>
+    <string name="onboarding_body_3">يمكنك حذف بيانات الصور والفيديو ووضع رمز اختياري للنقل.</string>
+    <string name="onboarding_title_4">ملفات كبيرة</string>
+    <string name="onboarding_body_4">للملفات الضخمة عطّل PIN واستخدم نقطة الاتصال واترك مساحة كافية.</string>
+    <string name="onboarding_title_5">جاهز</string>
+    <string name="onboarding_body_5">من الرئيسية افتح إرسال أو استلام. الدليل متاح دائماً.</string>
+    <string name="notification_channel">نقل نو</string>
+    <string name="notification_stop">إيقاف</string>
+    <string name="server_running">الخادم يعمل</string>
+
+    <string name="planner_title">التقويم والتخطيط</string>
+    <string name="pick_date">اختر التاريخ</string>
+    <string name="add_event">إضافة موعد</string>
+    <string name="edit_event">تعديل الموعد</string>
+    <string name="event_title">العنوان</string>
+    <string name="event_note">ملاحظة</string>
+    <string name="event_time">الوقت</string>
+    <string name="enable_alarm">تذكير / منبّه</string>
+    <string name="alarm_set">تم ضبط المنبّه</string>
+    <string name="delete_confirm">حذف؟</string>
+    <string name="notes_list_title">الملاحظات</string>
+    <string name="add_note">ملاحظة جديدة</string>
+    <string name="edit_note">تعديل الملاحظة</string>
+    <string name="note_title">عنوان</string>
+    <string name="note_body">النص</string>
+    <string name="weather_title">الطقس</string>
+    <string name="weather_hint">يتطلب هذا القسم اتصالاً بالإنترنت (Open-Meteo).</string>
+    <string name="weather_city">اسم المدينة</string>
+    <string name="weather_fetch">جلب الطقس</string>
+    <string name="weather_not_found">المدينة غير موجودة</string>
+    <string name="weather_error">خطأ: %1$s</string>
+    <string name="reminders_channel">تذكيرات نقل نو</string>
+    <string name="tools_life">الحياة اليومية</string>
+    <string name="tool_planner">التقويم والمواعيد والمنبّه</string>
+    <string name="tool_notes_list">الملاحظات</string>
+    <string name="tool_weather">الطقس</string>
+
+
+    <string name="storage_title">إدارة التخزين</string>
+    <string name="storage_refresh">تحديث الحالة</string>
+    <string name="storage_clear_cache">مسح كاش التطبيق</string>
+    <string name="storage_clear_temp">مسح ملفات النقل المؤقتة</string>
+    <string name="storage_free">المساحة الحرة: %1$s من %2$s</string>
+    <string name="storage_cache">كاش التطبيق: %1$s</string>
+    <string name="storage_temp">مؤقت النقل: %1$s</string>
+    <string name="storage_hint">مسح الكاش يحرر مساحة دون حذف ملفاتك الشخصية.</string>
+    <string name="storage_done">تم</string>
+    <string name="safebox_title">الخزنة الآمنة</string>
+    <string name="safebox_hint">تُشفَّر الملفات على الجهاز برمز PIN.
+يُحفَظ الرمز كتجزئة. نسيانه يعني تعذر الاستعادة.</string>
+    <string name="safebox_unlock">فتح بـ PIN</string>
+    <string name="safebox_add">إضافة ملف للخزنة</string>
+    <string name="safebox_need_pin">افتح بـ PIN أولاً</string>
+    <string name="safebox_pin_set">تم حفظ PIN</string>
+    <string name="safebox_wrong">PIN خاطئ</string>
+    <string name="safebox_locked">مقفلة — أدخل PIN</string>
+    <string name="music_title">مشغل الموسيقى</string>
+    <string name="music_hint">اختر ملفاً صوتياً</string>
+    <string name="music_pick">اختيار أغنية</string>
+    <string name="music_play">تشغيل</string>
+    <string name="music_pause">إيقاف مؤقت</string>
+    <string name="music_stop">إيقاف</string>
+    <string name="video_title">مشغل الفيديو</string>
+    <string name="video_pick">اختيار فيديو</string>
+    <string name="preview_title">معاينة الملف</string>
+    <string name="preview_pick">اختيار ملف</string>
+    <string name="preview_hint">يدعم النص والصور وPDF. ملفات Office تُفتح بتطبيق النظام.</string>
+    <string name="preview_pdf_pages">PDF — %1$d صفحة</string>
+    <string name="preview_external">فُتح بتطبيق خارجي</string>
+    <string name="preview_unsupported">هذا النوع غير مدعوم داخلياً</string>
+    <string name="downloader_title">تنزيل من رابط</string>
+    <string name="downloader_hint">روابط الملفات المباشرة فقط (mp4/jpg/…). روابط صفحات إنستغرام/واتساب نادراً ما تعمل دون رابط مباشر.</string>
+    <string name="downloader_url">رابط مباشر</string>
+    <string name="downloader_go">تنزيل</string>
+    <string name="downloader_bad_url">أدخل رابط http/https صالحاً</string>
+    <string name="downloader_saved">حُفظ:
+%1$s</string>
+    <string name="tools_media">الوسائط والملفات</string>
+    <string name="tool_storage">إدارة التخزين</string>
+    <string name="tool_safebox">الخزنة الآمنة</string>
+    <string name="tool_music">مشغل الموسيقى</string>
+    <string name="tool_video">مشغل الفيديو</string>
+    <string name="tool_preview">معاينة الملف</string>
+    <string name="tool_downloader">تنزيل من رابط مباشر</string>
+
+
+    <string name="pin_strength_weak">رمز ضعيف — استخدم ٨ أحرف على الأقل مع أرقام</string>
+    <string name="pin_strength_fair">رمز متوسط — أضف رمزاً لمزيد من القوة</string>
+    <string name="pin_strength_good">رمز جيد</string>
+    <string name="avatar_saved">تم حفظ الصورة</string>
+    <string name="download_folder_default">الافتراضي: مجلد التطبيق</string>
+
+    <string name="share_clipboard">إضافة نص الحافظة للنقل</string>
+    <string name="clipboard_empty">الحافظة فارغة</string>
+    <string name="clipboard_ready">النص جاهز للمشاركة</string>
+    <string name="pairing_code_hint">رمز من ٦ أرقام</string>
+    <string name="connect_with_code">الاتصال بالرمز</string>
+    <string name="guest_mode_10min">وضع الضيف (١٠ دقائق)</string>
+    <string name="guest_mode_on">وضع الضيف فعّال لمدة ١٠ دقائق</string>
+    <string name="scanning_lan">جارٍ البحث في الشبكة المحلية…</string>
+    <string name="no_peers">لم يتم العثور على جهاز</string>
+    <string name="peers_found">تم العثور على %1$d جهاز</string>
+    <string name="looking_for_code">جارٍ البحث عن الرمز…</string>
+    <string name="code_not_found">لم يُعثر على الرمز</string>
+    <string name="meta_report_title">تقرير الخصوصية</string>
+    <string name="meta_report_body">حذف البيانات الوصفية: %1$s\nرمز النقل: %2$s\nرمز الاقتران: %3$s</string>
+
+    <string name="tool_remote_pc">التحكم عن بُعد بالكمبيوتر</string>
+    <string name="remote_pc_title">التحكم عن بُعد بويندوز</string>
+    <string name="remote_pc_hint">شغّل pc-agent على الكمبيوتر أولاً (ويندوز ٧–١١).</string>
+    <string name="remote_pc_host">عنوان الجهاز مثل 192.168.1.5:8765</string>
+    <string name="remote_pc_connect">اتصال وعرض الشاشة</string>
+    <string name="remote_pc_stop">إيقاف</string>
+    <string name="remote_pc_connecting">جارٍ الاتصال…</string>
+    <string name="remote_pc_connected">متصل بـ %1$s — %2$d×%3$d</string>
+    <string name="remote_pc_error">خطأ: %1$s</string>
+    <string name="remote_pc_type">الكتابة على الكمبيوتر</string>
+    <string name="multi_peer_hint">يمكن لعدة أشخاص التنزيل معاً من نفس الخادم.</string>
+    <string name="udp_send_title">إرسال UDP</string>
+    <string name="udp_recv_title">استقبال UDP</string>
+    <string name="udp_hint">نقل سريع على الشبكة المحلية ببروتوكول NAGU.</string>
+    <string name="udp_target_ip">IP المستلم</string>
+    <string name="udp_send_go">إرسال عبر UDP</string>
+    <string name="udp_need_ip_file">حدد IP والملف</string>
+    <string name="udp_file_picked">تم اختيار الملف</string>
+    <string name="udp_send_done">اكتمل إرسال UDP</string>
+    <string name="udp_error">خطأ UDP: %1$s</string>
+    <string name="udp_recv_hint">يستمع على المنفذ %1$d</string>
+    <string name="udp_listen">بدء / إيقاف الاستماع</string>
+    <string name="udp_idle">جاهز</string>
+    <string name="udp_listening">يستمع على %1$d…</string>
+    <string name="udp_saved">حُفظ:
+%1$s</string>
+    <string name="pick_files_short">اختيار ملف</string>
+    <string name="tool_udp_send">إرسال UDP</string>
+    <string name="tool_udp_recv">استقبال UDP</string>
+
+    <string name="camera_permission_needed">يلزم إذن الكاميرا لمسح QR</string>
+    <string name="qr_scan_prompt">وجّه نحو رمز نقل نو</string>
+    <string name="qr_naghl_detected">عنوان نقل نو: %1$s</string>
+    <string name="qr_enter_text">أدخل النص</string>
+    <string name="qr_created">تم إنشاء QR</string>
+    <string name="tool_qr">إنشاء ومسح QR</string>
+
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="ok">حسناً</string>
+    <string name="cancel">إلغاء</string>
+    <string name="stopped">توقف</string>
+    <string name="enter_address_or_qr">أدخل العنوان أو امسح QR</string>
+    <string name="invalid_qr">رمز QR غير صالح</string>
+    <string name="qr_empty">لم يُقرأ رمز</string>
+    <string name="list_files_first">احصل على قائمة الملفات أولاً</string>
+    <string name="saved_ok">تم الحفظ</string>
+    <string name="toast_no_files_in_folder">لا توجد ملفات في المجلد</string>
+    <string name="toast_zipping">جارٍ الضغط…</string>
+    <string name="toast_zip_ready">ZIP جاهز</string>
+    <string name="toast_zip_fail">فشل ZIP</string>
+    <string name="toast_files_from_folder">%1$d ملف من المجلد</string>
+    <string name="toast_files_selected">تم اختيار %1$d ملف</string>
+    <string name="toast_no_address">لا يوجد عنوان</string>
+    <string name="toast_copied">تم النسخ: %1$s</string>
+    <string name="toast_shared_received">تم استلام %1$d ملف</string>
+    <string name="toast_pick_files_first">اختر الملفات أولاً</string>
+    <string name="toast_wifi_direct_creating">جارٍ إنشاء مجموعة Wi-Fi Direct…</string>
+    <string name="toast_server_started">بدأ الخادم</string>
+    <string name="toast_error">خطأ: %1$s</string>
+    <string name="toast_qr_not_ready">QR غير جاهز</string>
+    <string name="toast_qr_saved">تم حفظ QR في المعرض</string>
+    <string name="toast_save_fail">فشل الحفظ: %1$s</string>
+    <string name="toast_files_count">%1$d ملف</string>
+    <string name="status_server_running_hotspot">النقطة الساخنة مفعّلة — امسح QR</string>
+    <string name="status_server_running_lan">الخادم يعمل — نفس الشبكة</string>
+    <string name="label_address_qr">العنوان: http://%1$s
+(أو امسح QR)</string>
+    <string name="toast_ip_not_found">لم يُعثر على IP. فعّل النقطة الساخنة أو Wi-Fi Direct.</string>
+    <string name="toast_large_file_hint">حوالي %.1f غيغا — عطّل PIN واستخدم النقطة الساخنة</string>
+    <string name="tool_speed">اختبار سرعة الشبكة</string>
+    <string name="speed_hint">أدخل عنوان خادم نقل نو على نفس الشبكة.</string>
+    <string name="speed_run">بدء الاختبار</string>
+    <string name="speed_running">جارٍ القياس…</string>
+    <string name="speed_latency">متوسط التأخير: %1$d ms (الحد الأدنى %2$d ms)</string>
+    <string name="speed_throughput">عينة الإنتاجية: %1$s (%2$d بايت)</string>
+    <string name="speed_note">اختبار خفيف — النقل الحقيقي عادة أسرع.</string>
+    <string name="status_complete">اكتمل</string>
+    <string name="clients_connected">عملاء نشطون: %1$d</string>
+    <string name="file_manager_title">مدير الملفات</string>
+    <string name="file_manager_hint">تصفح الوسائط حسب الفئة</string>
+    <string name="file_manager_count">%1$d عنصر</string>
+    <string name="fm_images">صور</string>
+    <string name="fm_video">فيديو</string>
+    <string name="fm_audio">صوت</string>
+    <string name="fm_apk">APK</string>
+    <string name="fm_docs">مستندات</string>
+    <string name="fm_downloads">التنزيلات</string>
+    <string name="share">مشاركة</string>
+    <string name="dup_title">صور مكررة</string>
+    <string name="dup_hint">يكتشف الصور المتطابقة تقريباً ويحتفظ بأول ملف في كل مجموعة.</string>
+    <string name="dup_scan">فحص المكررات</string>
+    <string name="dup_delete_extras">حذف الزوائد</string>
+    <string name="dup_scanning">جارٍ الفحص…</string>
+    <string name="dup_result">%1$d مجموعة · %2$d ملف إضافي</string>
+    <string name="dup_group">%1$d ملف · %2$s</string>
+    <string name="dup_deleted">تم حذف %1$d ملف</string>
+    <string name="compress_title">ضغط الفيديو</string>
+    <string name="compress_hint">FFmpeg H.264. CRF أعلى = حجم أصغر.</string>
+    <string name="compress_pick">اختر فيديو</string>
+    <string name="compress_quality">الجودة (CRF 18–36)</string>
+    <string name="compress_run">ضغط</string>
+    <string name="compress_running">جارٍ الضغط…</string>
+    <string name="compress_done">تم: %1$s — %2$s</string>
+    <string name="compress_fail">فشل الضغط</string>
+    <string name="pdf_to_images_done">تم تحويل %1$d صفحة إلى صور</string>
+    <string name="music_pick_hint">ملفات صوتية متعددة (قائمة تشغيل)</string>
+    <string name="music_eq">معادل بسيط</string>
+    <string name="video_pick_hint">عدة فيديوهات للتشغيل المتتابع</string>
+    <string name="tool_file_manager">مدير الملفات</string>
+    <string name="tool_duplicates">صور مكررة</string>
+    <string name="tool_compress">ضغط الفيديو</string>
+    <string name="download_paused">توقف التنزيل — تم الاحتفاظ بالجزء</string>
+    <string name="download_resume">متابعة التنزيل</string>
+    <string name="download_interrupted">انقطع: %1$s — يمكنك المتابعة</string>
+    <string name="download_can_resume">انقطع الاتصال. الملف غير تالف؛ اضغط متابعة</string>
+    <string name="radar_title">بالقرب (رادار)</string>
+    <string name="radar_hint">أجهزة نقل نو على نفس الشبكة تظهر تلقائياً.</string>
+    <string name="radar_scanning">جارٍ البحث…</string>
+    <string name="radar_found">تم العثور على %1$d جهاز</string>
+    <string name="radar_rescan">إعادة البحث</string>
+    <string name="pdf_to_word_title">PDF إلى وورد</string>
+    <string name="pdf_to_word_hint">كل صفحة تُحفظ كصورة داخل ملف .doc متوافق مع Word.</string>
+    <string name="pdf_to_word_pick">اختر PDF</string>
+    <string name="pdf_to_word_running">جارٍ التحويل…</string>
+    <string name="pdf_to_word_done">تم الحفظ:
+%1$s</string>
+    <string name="tool_radar">رادار قريب</string>
+    <string name="tool_pdf_word">PDF إلى وورد</string>
+    <string name="pdf_to_word_ocr_hint">يستخرج OCR نصاً قابلاً للتحرير إلى ملف .doc و.txt. الدقة أفضل للاتينية.</string>
+    <string name="pdf_to_word_page_progress">صفحة %1$d من %2$d — OCR…</string>
+    <string name="pdf_to_word_empty_page">[صفحة %1$d: لم يُتعرف على نص]</string>
+    <string name="pdf_to_word_page_header">صفحة %1$d</string>
+    <string name="pdf_to_word_ocr_done">اكتمل OCR
+صفحات: %1$d · أحرف: %2$d
+وورد:
+%3$s
+نص:
+%4$s</string>
+    <string name="fm_search">بحث في الاسم أو المسار…</string>
+    <string name="storage_clear_strip">مسح ذاكرة التخزين المؤقت</string>
+    <string name="storage_cleared_n">تم حذف %1$d ملف</string>
+    <string name="pdf_to_word_ocr_hint_v2">العربية/الفارسية عبر Tesseract. يُحمّل النموذج مرة واحدة. الناتج: وورد قابل للتحرير + نص.</string>
+    <string name="pdf_ocr_lang">لغة المستند</string>
+    <string name="pdf_lang_fa">فارسی</string>
+    <string name="pdf_lang_ar">العربية</string>
+    <string name="pdf_lang_fa_ar">فارسی+عربي</string>
+    <string name="pdf_lang_en">إنجليزي</string>
+    <string name="pdf_lang_all">الكل</string>
+    <string name="pdf_ocr_preparing">تجهيز نماذج OCR…</string>
+    <string name="pdf_ocr_model_fail">فشل تنزيل النموذج: %1$s</string>
+    <string name="pdf_ocr_need_net">يلزم الإنترنت مرة لتنزيل نماذج العربية/الفارسية</string>
+    <string name="translate_title">ترجمة (Google)</string>
+    <string name="translate_hint">أدخل نصاً أو ملفاً. الترجمة عبر Google Translate (يلزم الإنترنت).</string>
+    <string name="translate_source">النص المصدر</string>
+    <string name="translate_source_hint">اكتب هنا أو من ملف/الحافظة…</string>
+    <string name="translate_result">الترجمة</string>
+    <string name="translate_result_hint">تظهر النتيجة هنا</string>
+    <string name="translate_run">ترجم</string>
+    <string name="translate_from_file">من ملف</string>
+    <string name="translate_clear">مسح</string>
+    <string name="translate_paste">لصق</string>
+    <string name="translate_copy">نسخ الترجمة</string>
+    <string name="translate_empty">لا يوجد نص</string>
+    <string name="translate_working">جارٍ الإرسال إلى Google Translate…</string>
+    <string name="translate_done">تمت الترجمة</string>
+    <string name="translate_detected">اللغة المكتشفة: %1$s</string>
+    <string name="translate_error">خطأ: %1$s</string>
+    <string name="translate_same_lang">لغة المصدر والهدف متطابقتان</string>
+    <string name="translate_swap_auto">حدد لغة مصدر قبل التبديل</string>
+    <string name="translate_file_empty">ملف فارغ أو غير قابل للقراءة</string>
+    <string name="translate_file_loaded">تم تحميل الملف (%1$d حرفاً)</string>
+    <string name="translate_clip_empty">الحافظة فارغة</string>
+    <string name="translate_copied">تم النسخ</string>
+    <string name="tr_lang_auto">اكتشاف تلقائي</string>
+    <string name="tr_lang_fa">الفارسية</string>
+    <string name="tr_lang_ar">العربية</string>
+    <string name="tr_lang_en">الإنجليزية</string>
+    <string name="tr_lang_zh">الصينية</string>
+    <string name="tr_lang_tr">التركية</string>
+    <string name="tr_lang_de">الألمانية</string>
+    <string name="tr_lang_fr">الفرنسية</string>
+    <string name="tr_lang_es">الإسبانية</string>
+    <string name="tr_lang_ru">الروسية</string>
+    <string name="tr_lang_hi">الهندية</string>
+    <string name="tr_lang_ur">الأردية</string>
+    <string name="tool_translate">ترجمة Google</string>
+    <string name="translate_save">حفظ في ملف</string>
+    <string name="translate_share">مشاركة</string>
+    <string name="translate_saved">تم الحفظ:
+%1$s</string>
+    <string name="translate_no_net">لا يوجد إنترنت</string>
+    <string name="translate_timeout">انتهت مهلة الاتصال — أعد المحاولة</string>
+    <string name="folder_pick_title">مجلد: %1$d ملف</string>
+    <string name="folder_pick_message">إرسال منفصل أو كملف ZIP واحد؟</string>
+    <string name="folder_pick_zip">ZIP واحد</string>
+    <string name="folder_pick_separate">منفصل</string>
+    <string name="notif_transfer_body">%1$s · الرمز %2$s</string>
+    <string name="notif_transfer_big">الخادم يعمل
+العنوان: %1$s
+رمز الاقتران: %2$s</string>
+    <string name="history_clear">مسح السجل</string>
+    <string name="history_cleared">تم مسح السجل</string>
+    <string name="history_empty">لا توجد عمليات بعد</string>
+    <string name="history_received">استلام</string>
+    <string name="history_sent">إرسال</string>
+    <string name="pdf_no_images">لم يتم اختيار صور</string>
+    <string name="pdf_images_count">%1$d صورة</string>
+    <string name="pdf_building">جارٍ إنشاء PDF…</string>
+    <string name="pdf_saved">تم الحفظ:
+%1$s</string>
+    <string name="pdf_ready">PDF جاهز</string>
+    <string name="udp_progress">%1$d%% · %2$d KB</string>
+    <string name="udp_peer_ip">IP المستلم</string>
+    <string name="udp_pick_file">اختيار ملف</string>
+    <string name="udp_send">إرسال UDP</string>
+    <string name="privacy_body"><![CDATA[سياسة الخصوصية — نقل نو
+
+١. بدون حساب
+لا حاجة للتسجيل.
+
+٢. بدون سحابة للنقل الأساسي
+الملفات تنتقل فقط بين جهازك والمستلم على الشبكة المحلية.
+
+٣. الأذونات
+الكاميرا (QR)، التخزين، الاكتشاف القريب، الإشعارات، الإنترنت للترجمة والطقس فقط.
+
+٤. البيانات الوصفية
+عند التفعيل تُحذف على الجهاز ولا تُرفع.
+
+٥. السجل
+محلي فقط ويمكن مسحه.
+
+٦. تشفير اختياري
+مع رمز PIN يتم التشفير بـ AES على الجهاز.
+
+المطور: مهدي طريري — mahditariri@gmail.com]]></string>
+    <string name="badge_offline">دون اتصال</string>
+    <string name="status_connecting">جارٍ الاتصال…</string>
+    <string name="status_searching_peers">البحث عن الأجهزة القريبة…</string>
+    <string name="status_qr_ok">تم تأكيد QR%1$s — جارٍ الاتصال…</string>
+    <string name="status_connect_to">الاتصال بـ %1$s…</string>
+    <string name="toast_pick_file_first">اختر ملفاً أولاً</string>
+    <string name="toast_pin_min4">رمز PIN على الأقل 4 أحرف</string>
+    <string name="status_processing">جارٍ المعالجة…</string>
+    <string name="status_done">تم</string>
+    <string name="meta_selected_count">تم اختيار %1$d ملف</string>
+    <string name="meta_processing_count">جارٍ معالجة %1$d ملف…</string>
+    <string name="log_viewer_title">سجل النظام</string>
+    <string name="log_file_enable">حفظ في ملف</string>
+    <string name="log_refresh">تحديث</string>
+    <string name="log_clear">مسح</string>
+    <string name="log_copy">نسخ</string>
+    <string name="log_share">مشاركة</string>
+    <string name="log_copied">تم نسخ السجل</string>
+    <string name="log_empty">لا توجد سجلات بعد</string>
+    <string name="tool_logs">السجل والتشخيص</string>
+    <string name="translate_progress">ترجمة الجزء %1$d من %2$d…</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#90CAF9</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#1A237E</color>
+    <color name="accent">#64FFDA</color>
+    <color name="accent_soft">#004D40</color>
+    <color name="background">#0B0F14</color>
+    <color name="surface">#161B22</color>
+    <color name="text_primary">#E8EEF5</color>
+    <color name="text_secondary">#9AA5B1</color>
+    <color name="error">#EF5350</color>
+    <color name="card_send">#132238</color>
+    <color name="card_receive">#0F2A28</color>
+    <color name="card_meta">#2A2118</color>
+    <color name="card_settings">#241828</color>
+</resources>

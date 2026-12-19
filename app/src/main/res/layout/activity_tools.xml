@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:layoutDirection="locale">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary"
+        app:title="@string/tools"
+        app:titleTextColor="@android:color/white"
+        app:navigationIcon="@drawable/ic_nav_back"
+        app:navigationIconTint="@android:color/white" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/tools_transfer" android:textStyle="bold" android:textColor="@color/primary" android:textSize="13sp" android:textAlignment="viewStart" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToolSend" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/send_files" style="@style/Widget.Material3.Button.TonalButton" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToolReceive" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/receive_files" style="@style/Widget.Material3.Button.TonalButton" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToolGuide" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/guide_title" style="@style/Widget.Material3.Button.OutlinedButton" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/tools_clean" android:textStyle="bold" android:textColor="@color/primary" android:textSize="13sp" android:textAlignment="viewStart" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToolMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/tool_meta_batch" style="@style/Widget.Material3.Button.TonalButton" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToolPdf" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tool_pdf" style="@style/Widget.Material3.Button.TonalButton" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/tools_security" android:textStyle="bold" android:textColor="@color/primary" android:textSize="13sp" android:textAlignment="viewStart" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToolLock" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/tool_lock" style="@style/Widget.Material3.Button.TonalButton" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToolNotes" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tool_notes" style="@style/Widget.Material3.Button.TonalButton" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/tools_qr" android:textStyle="bold" android:textColor="@color/primary" android:textSize="13sp" android:textAlignment="viewStart" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnToolQr" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/tool_qr" style="@style/Widget.Material3.Button.TonalButton" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

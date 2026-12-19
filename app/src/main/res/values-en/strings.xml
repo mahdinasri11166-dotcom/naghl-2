@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Naghl Now</string>
+    <string name="send_files">Send files</string>
+    <string name="receive_files">Receive files</string>
+    <string name="clean_metadata">Clean metadata</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="select_files">Select files</string>
+    <string name="select_files_hint">Select files (long-press = folder)</string>
+    <string name="start_server">Start server</string>
+    <string name="stop_server">Stop server</string>
+    <string name="waiting_for_connection">Waiting for connection…</string>
+    <string name="connected">Connected</string>
+    <string name="transferring">Transferring…</string>
+    <string name="transfer_complete">Transfer complete</string>
+    <string name="hotspot_hint">Fully offline transfer via hotspot or Wi‑Fi Direct — no internet, no account</string>
+    <string name="send_subtitle">Send via QR, network address, or Wi‑Fi Direct</string>
+    <string name="receive_subtitle">Scan a QR code or enter the server address</string>
+    <string name="metadata_subtitle">Remove location and camera tags from media</string>
+    <string name="settings_subtitle">Language, privacy, and transfer options</string>
+    <string name="strip_metadata">Auto-strip metadata (photo, audio, video)</string>
+    <string name="compress_images">Compress images on send</string>
+    <string name="transfer_pin">Transfer PIN (optional)</string>
+    <string name="transfer_pin_hint">Optional transfer PIN.
+
+• Small files: AES‑256‑GCM
+• Large files: AES‑256‑CTR + HMAC
+• Share the PIN only over a safe channel
+• Min 4 characters; 8+ recommended</string>
+    <string name="device_name">Device name</string>
+    <string name="device_name_hint">e.g. Mahdi\'s phone</string>
+    <string name="local_stats">Local stats</string>
+    <string name="reset_stats">Reset stats</string>
+    <string name="save_settings">Save settings</string>
+    <string name="saved">Saved</string>
+    <string name="language">App language</string>
+    <string name="lang_fa">فارسی</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="privacy">Privacy</string>
+    <string name="device">Device</string>
+    <string name="wifi_direct">Wi-Fi Direct (no manual hotspot)</string>
+    <string name="scan_qr">Scan QR</string>
+    <string name="discover_nearby">Discover nearby</string>
+    <string name="connect">Connect</string>
+    <string name="download_all">Download all</string>
+    <string name="cancel_download">Cancel download</string>
+    <string name="permission_needed">Required permissions not granted</string>
+    <string name="team_credit">A product of Now Development Team</string>
+    <string name="developer_name">Mahdi Tariri</string>
+    <string name="developer_line">Developer: Mahdi Tariri</string>
+    <string name="why_title">Why Naghl Now?</string>
+    <string name="why_body">File transfer should not mean ads, tracking, and clutter.
+
+Naghl Now is for people tired of bloated apps: move files on your local network, strip metadata when needed, and encrypt optionally — no account, no cloud.
+
+Light, transparent, free.</string>
+    <string name="contact_email">Email the developer</string>
+    <string name="developer_email">mahditariri@gmail.com</string>
+    <string name="about_body">Naghl Now — offline transfer and privacy toolkit
+
+• Hotspot, Wi‑Fi Direct, QR
+• Media metadata stripping
+• Safe box, secure notes, PDF
+• Planner, reminders, daily tools
+• No account, no ads, no trackers
+
+License: MIT</string>
+    <string name="strip_on">Strip metadata: ON (change in Settings)</string>
+    <string name="strip_off">Strip metadata: OFF — transfer only</string>
+    <string name="qr_hint">Receiver scans this QR</string>
+    <string name="server_address_hint">IP and port</string>
+    <string name="wifi_direct_devices">Wi-Fi Direct devices</string>
+    <string name="stats_format">Sent: %1$s\nReceived: %2$s\nTransfers: %3$d</string>
+    <string name="language_restart_hint">Language applies after save</string>
+    <string name="tile_receive">Naghl Now — Receive</string>
+    <string name="security_notes_title">Encryption notes</string>
+    <string name="security_notes_body">Naghl Now does not store your files on a cloud server.
+
+• Small files: AES‑256‑GCM (authenticated)
+• Large files: AES‑256‑CTR with HMAC‑SHA256
+• Key derivation: PBKDF2, 200,000 rounds
+• Each file gets its own random salt and IV
+• Safe-box PIN is stored as a hash, not plaintext
+• Metadata strip is separate from encryption
+• Never post the PIN in a public chat</string>
+    <string name="pin_too_short">PIN must be at least 4 characters</string>
+    <string name="tools">Tools</string>
+    <string name="tools_title">Toolkit</string>
+    <string name="tools_transfer">Transfer</string>
+    <string name="tools_clean">Cleanup</string>
+    <string name="tools_security">Security</string>
+    <string name="tools_qr">QR</string>
+    <string name="tool_meta_batch">Strip metadata (single / batch)</string>
+    <string name="tool_pdf">Photos to PDF</string>
+    <string name="tool_lock">Local file lock / encrypt</string>
+    <string name="tool_notes">Secure local notes</string>
+    <string name="tool_qr">Create and scan text/link QR</string>
+    <string name="guide_title">Connection and install guide</string>
+    <string name="history">History</string>
+    <string name="copy_address">Copy address</string>
+    <string name="save_qr">Save QR</string>
+    <string name="no_address">No address</string>
+    <string name="address_copied">Address copied</string>
+    <string name="pick_file_first">Select a file first</string>
+    <string name="processing">Processing…</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="no_space">Not enough storage space</string>
+    <string name="pdf_title">Photos to PDF</string>
+    <string name="pdf_hint">Pick photos; PDF is built with Android PdfDocument (no extra library).</string>
+    <string name="pdf_pick">Pick photos</string>
+    <string name="pdf_make">Create PDF</string>
+    <string name="pdf_none">No photos selected</string>
+    <string name="pdf_count">%1$d photos</string>
+    <string name="pdf_done">PDF ready</string>
+    <string name="file_lock_title">File lock</string>
+    <string name="file_lock_hint">Encrypt a file with a local PIN. Stays on this device.</string>
+    <string name="encrypt_save">Encrypt and save</string>
+    <string name="decrypt">Decrypt</string>
+    <string name="pick_file">Pick file</string>
+    <string name="no_file_selected">No file selected</string>
+    <string name="notes_title">Secure notes</string>
+    <string name="notes_hint">Text is stored on-device with a PIN (no cloud).</string>
+    <string name="notes_save">Save encrypted</string>
+    <string name="notes_load">Load</string>
+    <string name="qr_tools_title">QR tools</string>
+    <string name="qr_text_hint">Text or link</string>
+    <string name="qr_make">Create QR</string>
+    <string name="qr_scan">Scan QR</string>
+    <string name="default_download_folder">Default: app folder</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_start">Enter app</string>
+    <string name="onboarding_title_1">Welcome to Naghl Now</string>
+    <string name="onboarding_body_1">Move files between phones with no internet, no account, and no cloud server.</string>
+    <string name="onboarding_title_2">Connect in 3 steps</string>
+    <string name="onboarding_body_2">1) Sender turns on hotspot\n2) Receiver joins that hotspot\n3) Scan the QR or enter the address</string>
+    <string name="onboarding_title_3">Privacy</string>
+    <string name="onboarding_body_3">You can strip photo/video metadata and optionally set a transfer PIN.</string>
+    <string name="onboarding_title_4">Large files</string>
+    <string name="onboarding_body_4">For multi-GB files, turn PIN off, use hotspot, and keep free space on the receiver.</string>
+    <string name="onboarding_title_5">Ready</string>
+    <string name="onboarding_body_5">From Home open Send or Receive. The guide is always available.</string>
+    <string name="notification_channel">Naghl Now</string>
+    <string name="notification_stop">Stop</string>
+    <string name="server_running">Server running</string>
+
+    <string name="planner_title">Calendar &amp; planner</string>
+    <string name="pick_date">Pick date</string>
+    <string name="add_event">Add event</string>
+    <string name="edit_event">Edit event</string>
+    <string name="event_title">Title</string>
+    <string name="event_note">Note</string>
+    <string name="event_time">Time</string>
+    <string name="enable_alarm">Reminder / alarm</string>
+    <string name="alarm_set">Alarm scheduled</string>
+    <string name="delete_confirm">Delete?</string>
+    <string name="notes_list_title">Notes</string>
+    <string name="add_note">New note</string>
+    <string name="edit_note">Edit note</string>
+    <string name="note_title">Title</string>
+    <string name="note_body">Body</string>
+    <string name="weather_title">Weather</string>
+    <string name="weather_hint">Internet is required for this screen (Open-Meteo, no API key).</string>
+    <string name="weather_city">City name</string>
+    <string name="weather_fetch">Get weather</string>
+    <string name="weather_not_found">City not found</string>
+    <string name="weather_error">Error: %1$s</string>
+    <string name="reminders_channel">Naghl Now reminders</string>
+    <string name="tools_life">Daily life</string>
+    <string name="tool_planner">Calendar, plans &amp; alarms</string>
+    <string name="tool_notes_list">Notes</string>
+    <string name="tool_weather">Weather</string>
+
+
+    <string name="storage_title">Storage manager</string>
+    <string name="storage_refresh">Refresh status</string>
+    <string name="storage_clear_cache">Clear app cache</string>
+    <string name="storage_clear_temp">Clear transfer temp files</string>
+    <string name="storage_free">Free: %1$s of %2$s</string>
+    <string name="storage_cache">App cache: %1$s</string>
+    <string name="storage_temp">Transfer temp: %1$s</string>
+    <string name="storage_hint">Clearing cache and temp files frees space. Your personal photos and documents are not deleted.</string>
+    <string name="storage_done">Done</string>
+    <string name="safebox_title">Safe box</string>
+    <string name="safebox_hint">Files are encrypted on this device with a PIN.
+The PIN is stored as a hash. If forgotten, recovery is impossible.</string>
+    <string name="safebox_unlock">Unlock with PIN</string>
+    <string name="safebox_add">Add file to safe box</string>
+    <string name="safebox_need_pin">Unlock with PIN first</string>
+    <string name="safebox_pin_set">PIN saved</string>
+    <string name="safebox_wrong">Wrong PIN</string>
+    <string name="safebox_locked">Locked — enter PIN</string>
+    <string name="music_title">Music player</string>
+    <string name="music_hint">Pick an audio file</string>
+    <string name="music_pick">Pick music</string>
+    <string name="music_play">Play</string>
+    <string name="music_pause">Pause</string>
+    <string name="music_stop">Stop</string>
+    <string name="video_title">Video player</string>
+    <string name="video_pick">Pick video</string>
+    <string name="preview_title">File preview</string>
+    <string name="preview_pick">Pick file</string>
+    <string name="preview_hint">Preview text, images, and PDF here. Word and Excel open with a system app.</string>
+    <string name="preview_pdf_pages">PDF — %1$d pages (first page preview)</string>
+    <string name="preview_external">Opened with external app</string>
+    <string name="preview_unsupported">This type is not previewed in-app</string>
+    <string name="downloader_title">Download from link</string>
+    <string name="downloader_hint">Direct media file URLs only (mp4/jpg/…). Instagram/WhatsApp page links usually need a direct file URL.</string>
+    <string name="downloader_url">Direct URL</string>
+    <string name="downloader_go">Download</string>
+    <string name="downloader_bad_url">Enter a valid http/https URL</string>
+    <string name="downloader_saved">Saved:
+%1$s</string>
+    <string name="tools_media">Media &amp; files</string>
+    <string name="tool_storage">Storage manager</string>
+    <string name="tool_safebox">Safe box</string>
+    <string name="tool_music">Music player</string>
+    <string name="tool_video">Video player</string>
+    <string name="tool_preview">File preview</string>
+    <string name="tool_downloader">Direct link download</string>
+
+
+    <string name="pin_strength_weak">Weak PIN — use 8+ chars with letters and digits</string>
+    <string name="pin_strength_fair">Fair PIN — add a symbol for better strength</string>
+    <string name="pin_strength_good">Good PIN</string>
+    <string name="avatar_saved">Avatar saved</string>
+    <string name="download_folder_default">Default: app folder</string>
+
+    <string name="share_clipboard">Add clipboard text to transfer</string>
+    <string name="clipboard_empty">Clipboard is empty</string>
+    <string name="clipboard_ready">Text ready to share</string>
+    <string name="pairing_code_hint">6-digit code</string>
+    <string name="connect_with_code">Connect with code</string>
+    <string name="guest_mode_10min">Guest mode (10 minutes)</string>
+    <string name="guest_mode_on">Guest mode on for 10 minutes</string>
+    <string name="scanning_lan">Scanning local network…</string>
+    <string name="no_peers">No device found — sender must start the server</string>
+    <string name="peers_found">%1$d device(s) found</string>
+    <string name="looking_for_code">Looking for code…</string>
+    <string name="code_not_found">Code not found — same Wi‑Fi/hotspot?</string>
+    <string name="meta_report_title">Privacy report</string>
+    <string name="meta_report_body">Strip metadata: %1$s\nTransfer PIN: %2$s\nPairing code: %3$s</string>
+
+    <string name="tool_remote_pc">Remote PC control</string>
+    <string name="remote_pc_title">Windows remote control</string>
+    <string name="remote_pc_hint">Run the pc-agent on the computer first (Windows 7–11). Phone and PC on the same network.</string>
+    <string name="remote_pc_host">PC address e.g. 192.168.1.5:8765</string>
+    <string name="remote_pc_connect">Connect &amp; view screen</string>
+    <string name="remote_pc_stop">Stop</string>
+    <string name="remote_pc_connecting">Connecting…</string>
+    <string name="remote_pc_connected">Connected to %1$s — %2$d×%3$d — touch = mouse</string>
+    <string name="remote_pc_error">Error: %1$s</string>
+    <string name="remote_pc_type">Type on PC</string>
+    <string name="multi_peer_hint">Multiple people can download from this server at once (parallel HTTP).</string>
+    <string name="udp_send_title">UDP send</string>
+    <string name="udp_recv_title">UDP receive</string>
+    <string name="udp_hint">Fast LAN transfer with NAGU (chunk + ACK). Receiver must be listening.</string>
+    <string name="udp_target_ip">Receiver IP (e.g. 192.168.43.1)</string>
+    <string name="udp_send_go">Send via UDP</string>
+    <string name="udp_need_ip_file">Set IP and file</string>
+    <string name="udp_file_picked">File selected</string>
+    <string name="udp_send_done">UDP send complete</string>
+    <string name="udp_error">UDP error: %1$s</string>
+    <string name="udp_recv_hint">Listens on port %1$d. Sender enters this phone’s IP.</string>
+    <string name="udp_listen">Start / stop listening</string>
+    <string name="udp_idle">Idle — not listening</string>
+    <string name="udp_listening">Listening on port %1$d…</string>
+    <string name="udp_saved">Saved:
+%1$s</string>
+    <string name="pick_files_short">Pick file</string>
+    <string name="tool_udp_send">UDP file send</string>
+    <string name="tool_udp_recv">UDP file receive</string>
+
+    <string name="camera_permission_needed">Camera permission is required to scan QR</string>
+    <string name="qr_scan_prompt">Point at a Naghl Now QR code</string>
+    <string name="qr_naghl_detected">Naghl address: %1$s</string>
+    <string name="qr_enter_text">Enter text</string>
+    <string name="qr_created">QR created</string>
+    <string name="tool_qr">Create &amp; scan QR</string>
+
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="stopped">Stopped</string>
+    <string name="enter_address_or_qr">Enter address or scan QR</string>
+    <string name="invalid_qr">Not a valid Naghl Now QR</string>
+    <string name="qr_empty">No code read</string>
+    <string name="list_files_first">Fetch file list first</string>
+    <string name="saved_ok">Saved</string>
+    <string name="toast_no_files_in_folder">No files in folder</string>
+    <string name="toast_zipping">Compressing…</string>
+    <string name="toast_zip_ready">ZIP ready</string>
+    <string name="toast_zip_fail">ZIP failed</string>
+    <string name="toast_files_from_folder">%1$d files from folder</string>
+    <string name="toast_files_selected">%1$d files selected</string>
+    <string name="toast_no_address">No address</string>
+    <string name="toast_copied">Copied: %1$s</string>
+    <string name="toast_shared_received">%1$d shared files received</string>
+    <string name="toast_pick_files_first">Select files first</string>
+    <string name="toast_wifi_direct_creating">Creating Wi-Fi Direct group…</string>
+    <string name="toast_server_started">Server started</string>
+    <string name="toast_error">Error: %1$s</string>
+    <string name="toast_qr_not_ready">QR not ready</string>
+    <string name="toast_qr_saved">QR saved to gallery</string>
+    <string name="toast_save_fail">Save failed: %1$s</string>
+    <string name="toast_files_count">%1$d files</string>
+    <string name="status_server_running_hotspot">Hotspot on — receiver joins this hotspot and scans QR</string>
+    <string name="status_server_running_lan">Server running — connect the other device to the same network</string>
+    <string name="label_address_qr">Address: http://%1$s
+(or scan QR)</string>
+    <string name="toast_ip_not_found">IP not found. Turn on hotspot or Wi-Fi Direct.</string>
+    <string name="toast_large_file_hint">About %.1f GB — disable PIN and use hotspot</string>
+    <string name="tool_speed">LAN speed test</string>
+    <string name="speed_hint">Enter Naghl Now server address (e.g. 192.168.43.1:8080). Same network required.</string>
+    <string name="speed_run">Run test</string>
+    <string name="speed_running">Measuring…</string>
+    <string name="speed_latency">Avg latency: %1$d ms (min %2$d ms)</string>
+    <string name="speed_throughput">Sample throughput: %1$s (sample %2$d bytes)</string>
+    <string name="speed_note">Light probe — real file transfer is usually faster.</string>
+    <string name="status_complete">Complete</string>
+    <string name="clients_connected">Active clients: %1$d</string>
+    <string name="file_manager_title">File manager</string>
+    <string name="file_manager_hint">Browse device media by category</string>
+    <string name="file_manager_count">%1$d items</string>
+    <string name="fm_images">Images</string>
+    <string name="fm_video">Video</string>
+    <string name="fm_audio">Audio</string>
+    <string name="fm_apk">APK</string>
+    <string name="fm_docs">Documents</string>
+    <string name="fm_downloads">Downloads</string>
+    <string name="share">Share</string>
+    <string name="dup_title">Duplicate photos</string>
+    <string name="dup_hint">Finds same-size images with matching fingerprint. Keeps the first file in each group.</string>
+    <string name="dup_scan">Scan duplicates</string>
+    <string name="dup_delete_extras">Delete extras</string>
+    <string name="dup_scanning">Scanning…</string>
+    <string name="dup_result">%1$d groups · %2$d extra files</string>
+    <string name="dup_group">%1$d files · %2$s</string>
+    <string name="dup_deleted">Deleted %1$d files</string>
+    <string name="compress_title">Compress video</string>
+    <string name="compress_hint">FFmpeg H.264. Higher CRF = smaller file, lower quality.</string>
+    <string name="compress_pick">Pick video</string>
+    <string name="compress_quality">Quality (CRF 18–36)</string>
+    <string name="compress_run">Compress</string>
+    <string name="compress_running">Compressing…</string>
+    <string name="compress_done">Done: %1$s — %2$s</string>
+    <string name="compress_fail">Compression failed (FFmpeg)</string>
+    <string name="pdf_to_images_done">Converted %1$d pages to images</string>
+    <string name="music_pick_hint">Select multiple audio files (playlist)</string>
+    <string name="music_eq">Simple equalizer</string>
+    <string name="video_pick_hint">Select multiple videos for a queue</string>
+    <string name="tool_file_manager">File manager</string>
+    <string name="tool_duplicates">Duplicate photos</string>
+    <string name="tool_compress">Compress video</string>
+    <string name="download_paused">Download paused — partial file kept</string>
+    <string name="download_resume">Resume download</string>
+    <string name="download_interrupted">Interrupted: %1$s — you can resume</string>
+    <string name="download_can_resume">Connection lost. File is not corrupted; tap Resume</string>
+    <string name="radar_title">Nearby (radar)</string>
+    <string name="radar_hint">Naghl Now devices on this network appear automatically. Tap one to connect.</string>
+    <string name="radar_scanning">Scanning nearby…</string>
+    <string name="radar_found">%1$d device(s) found</string>
+    <string name="radar_rescan">Scan again</string>
+    <string name="pdf_to_word_title">PDF to Word</string>
+    <string name="pdf_to_word_hint">Each PDF page is embedded as an image in a Word-compatible .doc file.</string>
+    <string name="pdf_to_word_pick">Pick PDF</string>
+    <string name="pdf_to_word_running">Converting…</string>
+    <string name="pdf_to_word_done">Saved:
+%1$s</string>
+    <string name="tool_radar">Nearby radar</string>
+    <string name="tool_pdf_word">PDF to Word</string>
+    <string name="pdf_to_word_ocr_hint">On-device OCR extracts real editable text into a Word-compatible .doc and a .txt file. Best accuracy for Latin scripts.</string>
+    <string name="pdf_to_word_page_progress">Page %1$d of %2$d — OCR…</string>
+    <string name="pdf_to_word_empty_page">[Page %1$d: no text recognized]</string>
+    <string name="pdf_to_word_page_header">Page %1$d</string>
+    <string name="pdf_to_word_ocr_done">OCR done
+Pages: %1$d · chars: %2$d
+Word:
+%3$s
+Text:
+%4$s</string>
+    <string name="fm_search">Search name or path…</string>
+    <string name="storage_clear_strip">Clear metadata/temp cache</string>
+    <string name="storage_cleared_n">Deleted %1$d files</string>
+    <string name="pdf_to_word_ocr_hint_v2">Persian/Arabic use Tesseract (fas/ara). Language models download once (needs internet). Output: editable Word + plain text.</string>
+    <string name="pdf_ocr_lang">Document language</string>
+    <string name="pdf_lang_fa">Persian</string>
+    <string name="pdf_lang_ar">Arabic</string>
+    <string name="pdf_lang_fa_ar">FA+AR</string>
+    <string name="pdf_lang_en">English</string>
+    <string name="pdf_lang_all">All</string>
+    <string name="pdf_ocr_preparing">Preparing OCR models…</string>
+    <string name="pdf_ocr_model_fail">Model download failed: %1$s</string>
+    <string name="pdf_ocr_need_net">Internet required once to download Persian/Arabic OCR models</string>
+    <string name="translate_title">Translate (Google)</string>
+    <string name="translate_hint">Enter text or load a file. Translation uses Google Translate (internet required).</string>
+    <string name="translate_source">Source text</string>
+    <string name="translate_source_hint">Type here, or load file / paste…</string>
+    <string name="translate_result">Translation</string>
+    <string name="translate_result_hint">Result appears here</string>
+    <string name="translate_run">Translate</string>
+    <string name="translate_from_file">From file</string>
+    <string name="translate_clear">Clear</string>
+    <string name="translate_paste">Paste</string>
+    <string name="translate_copy">Copy result</string>
+    <string name="translate_empty">No text</string>
+    <string name="translate_working">Sending to Google Translate…</string>
+    <string name="translate_done">Done</string>
+    <string name="translate_detected">Detected language: %1$s</string>
+    <string name="translate_error">Error: %1$s</string>
+    <string name="translate_same_lang">Source and target are the same</string>
+    <string name="translate_swap_auto">Set a specific source language before swapping</string>
+    <string name="translate_file_empty">Empty or unreadable text file</string>
+    <string name="translate_file_loaded">File loaded (%1$d chars)</string>
+    <string name="translate_clip_empty">Clipboard empty</string>
+    <string name="translate_copied">Copied</string>
+    <string name="tr_lang_auto">Detect language</string>
+    <string name="tr_lang_fa">Persian</string>
+    <string name="tr_lang_ar">Arabic</string>
+    <string name="tr_lang_en">English</string>
+    <string name="tr_lang_zh">Chinese</string>
+    <string name="tr_lang_tr">Turkish</string>
+    <string name="tr_lang_de">German</string>
+    <string name="tr_lang_fr">French</string>
+    <string name="tr_lang_es">Spanish</string>
+    <string name="tr_lang_ru">Russian</string>
+    <string name="tr_lang_hi">Hindi</string>
+    <string name="tr_lang_ur">Urdu</string>
+    <string name="tool_translate">Google Translate</string>
+    <string name="translate_save">Save to file</string>
+    <string name="translate_share">Share</string>
+    <string name="translate_saved">Saved:
+%1$s</string>
+    <string name="translate_no_net">No internet connection</string>
+    <string name="translate_timeout">Connection timed out — try again</string>
+    <string name="folder_pick_title">Folder: %1$d files</string>
+    <string name="folder_pick_message">Send separately or as one ZIP?</string>
+    <string name="folder_pick_zip">One ZIP</string>
+    <string name="folder_pick_separate">Separate</string>
+    <string name="notif_transfer_body">%1$s · code %2$s</string>
+    <string name="notif_transfer_big">Server is running
+Address: %1$s
+Pairing code: %2$s
+Receiver can connect with QR or code.</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="history_empty">No transfers yet</string>
+    <string name="history_received">Received</string>
+    <string name="history_sent">Sent</string>
+    <string name="pdf_no_images">No images selected</string>
+    <string name="pdf_images_count">%1$d images</string>
+    <string name="pdf_building">Building PDF…</string>
+    <string name="pdf_saved">Saved:
+%1$s</string>
+    <string name="pdf_ready">PDF ready</string>
+    <string name="udp_progress">%1$d%% · %2$d KB</string>
+    <string name="udp_peer_ip">Peer IP</string>
+    <string name="udp_pick_file">Pick file</string>
+    <string name="udp_send">UDP send</string>
+    <string name="privacy_body"><![CDATA[Privacy Policy — Naghl Now
+
+1. No account
+You do not need to sign up.
+
+2. No cloud for core transfer
+Files move only between your device and the receiver on the local network.
+
+3. Permissions
+Camera (QR), storage/media, nearby for Wi-Fi Direct, notifications, internet only for translate and weather.
+
+4. Metadata
+When enabled, stripped on-device and never uploaded.
+
+5. Stats and history
+Stored only locally and can be cleared.
+
+6. Optional encryption
+With a transfer PIN, content is AES-encrypted on device.
+
+Developer: Mahdi Tariri — mahditariri@gmail.com]]></string>
+    <string name="badge_offline">Offline</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_searching_peers">Searching nearby devices…</string>
+    <string name="status_qr_ok">QR OK%1$s — connecting…</string>
+    <string name="status_connect_to">Connecting to %1$s…</string>
+    <string name="toast_pick_file_first">Pick a file first</string>
+    <string name="toast_pin_min4">PIN must be at least 4 characters</string>
+    <string name="status_processing">Processing…</string>
+    <string name="status_done">Done</string>
+    <string name="meta_selected_count">%1$d files selected</string>
+    <string name="meta_processing_count">Processing %1$d files…</string>
+    <string name="log_viewer_title">System log</string>
+    <string name="log_file_enable">Save to file</string>
+    <string name="log_refresh">Refresh</string>
+    <string name="log_clear">Clear</string>
+    <string name="log_copy">Copy</string>
+    <string name="log_share">Share</string>
+    <string name="log_copied">Log copied</string>
+    <string name="log_empty">No log entries yet</string>
+    <string name="tool_logs">Logs & debug</string>
+    <string name="translate_progress">Translating part %1$d of %2$d…</string>
+</resources>

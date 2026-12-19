@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?android:attr/colorBackground" android:layoutDirection="locale" >
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary"
+        app:title="@string/clean_metadata"
+        app:titleTextColor="@android:color/white"
+        app:navigationIcon="@drawable/ic_nav_back"
+        app:navigationIconTint="@android:color/white" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="عکس یا ویس را انتخاب کنید تا متادیتا (موقعیت، دوربین، تگ صوتی و …) حذف شود."
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"  android:textAlignment="viewStart" android:textDirection="locale" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSelectMedia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="انتخاب عکس / ویس / رسانه"
+        app:iconGravity="start" app:icon="@android:drawable/ic_menu_gallery" />
+
+    <TextView
+        android:id="@+id/tvSelectedFile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:visibility="gone"  android:textAlignment="viewStart" android:textDirection="locale" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStrip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="حذف متادیتا و ذخیره"
+        android:enabled="false"
+        style="@style/Widget.Material3.Button" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textSize="14sp"
+        android:textColor="@color/accent"
+        android:visibility="gone"  android:textAlignment="viewStart" android:textDirection="locale" />
+
+</LinearLayout>

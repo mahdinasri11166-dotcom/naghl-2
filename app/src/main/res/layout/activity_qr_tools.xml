@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:layoutDirection="locale">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar" android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize" android:background="@color/primary"
+            app:title="ابزار QR" app:titleTextColor="@android:color/white"
+            app:navigationIcon="@drawable/ic_nav_back" app:navigationIconTint="@android:color/white" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="متن یا لینک">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etText" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:minLines="3"
+                    android:gravity="top|start" android:inputType="textMultiLine" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMake" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:text="ساخت QR" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnScan" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="اسکن QR"
+                style="@style/Widget.Material3.Button.TonalButton" />
+            <ImageView android:id="@+id/imgQr" android:layout_width="240dp"
+                android:layout_height="240dp" android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp" android:background="@android:color/white"
+                android:contentDescription="QR" android:visibility="gone" />
+            <TextView android:id="@+id/tvResult" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:textAlignment="viewStart" android:textColor="@color/text_primary" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

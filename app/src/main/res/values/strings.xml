@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نقل نو</string>
+    <string name="send_files">ارسال فایل</string>
+    <string name="receive_files">دریافت فایل</string>
+    <string name="clean_metadata">پاک کردن متادیتا</string>
+    <string name="settings">تنظیمات</string>
+    <string name="about">درباره</string>
+    <string name="select_files">انتخاب فایل‌ها</string>
+    <string name="select_files_hint">انتخاب فایل‌ها (نگه‌داشتن = پوشه)</string>
+    <string name="start_server">شروع سرور</string>
+    <string name="stop_server">توقف سرور</string>
+    <string name="waiting_for_connection">در انتظار اتصال…</string>
+    <string name="connected">متصل شد</string>
+    <string name="transferring">در حال انتقال…</string>
+    <string name="transfer_complete">انتقال کامل شد</string>
+    <string name="hotspot_hint">انتقال کاملاً آفلاین با هات‌اسپات یا Wi‑Fi Direct — بدون اینترنت و بدون حساب</string>
+    <string name="send_subtitle">ارسال با QR، آدرس شبکه یا Wi‑Fi Direct</string>
+    <string name="receive_subtitle">اسکن QR یا ورود دستی آدرس سرور</string>
+    <string name="metadata_subtitle">حذف اطلاعات موقعیت و دوربین از رسانه</string>
+    <string name="settings_subtitle">زبان، حریم خصوصی و گزینه‌های انتقال</string>
+    <string name="strip_metadata">حذف خودکار متادیتا (عکس، ویس و ویدیو)</string>
+    <string name="compress_images">فشرده‌سازی عکس هنگام ارسال</string>
+    <string name="transfer_pin">رمز انتقال (اختیاری)</string>
+    <string name="transfer_pin_hint">رمز اختیاری برای انتقال فایل.
+
+• فایل کوچک: AES‑256‑GCM
+• فایل بزرگ: AES‑256‑CTR + HMAC
+• رمز را فقط از راه امن به گیرنده بگویید
+• حداقل ۴ کاراکتر؛ ۸ یا بیشتر بهتر است</string>
+    <string name="device_name">نام دستگاه</string>
+    <string name="device_name_hint">مثلاً گوشی مهدی</string>
+    <string name="local_stats">آمار محلی</string>
+    <string name="reset_stats">صفر کردن آمار</string>
+    <string name="save_settings">ذخیره تنظیمات</string>
+    <string name="saved">ذخیره شد</string>
+    <string name="language">زبان برنامه</string>
+    <string name="lang_fa">فارسی</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="privacy">حریم خصوصی</string>
+    <string name="device">دستگاه</string>
+    <string name="wifi_direct">Wi-Fi Direct (بدون هات‌اسپات دستی)</string>
+    <string name="scan_qr">اسکن QR</string>
+    <string name="discover_nearby">جستجوی نزدیک</string>
+    <string name="connect">اتصال</string>
+    <string name="download_all">دانلود همه فایل‌ها</string>
+    <string name="cancel_download">لغو دانلود</string>
+    <string name="permission_needed">مجوزهای لازم داده نشده است</string>
+    <string name="team_credit">کاری از تیم توسعهٔ نو</string>
+    <string name="developer_name">مهدی طریری</string>
+    <string name="developer_line">توسعه‌دهنده: مهدی طریری</string>
+    <string name="why_title">چرا نقل نو؟</string>
+    <string name="why_body">انتقال فایل نباید با تبلیغ، ردیابی و شلوغی همراه باشد.
+
+نقل نو برای کسانی است که از اپ‌های پرازدحام خسته شده‌اند:
+فقط جابه‌جایی فایل روی شبکه محلی، پاک‌سازی متادیتا در صورت نیاز، و رمز اختیاری — بدون حساب و بدون کلود.
+
+سبک، شفاف و رایگان.</string>
+    <string name="contact_email">ارسال ایمیل به توسعه‌دهنده</string>
+    <string name="developer_email">mahditariri@gmail.com</string>
+    <string name="about_body">نقل نو — انتقال آفلاین و جعبه ابزار حریم خصوصی
+
+• هات‌اسپات، Wi‑Fi Direct و QR
+• حذف متادیتای رسانه
+• گاوصندوق، یادداشت امن، PDF
+• تقویم، یادآوری و ابزارهای روزانه
+• بدون حساب، بدون تبلیغ، بدون ترکر
+
+مجوز: MIT</string>
+    <string name="strip_on">حذف متادیتا: روشن (از تنظیمات قابل تغییر است)</string>
+    <string name="strip_off">حذف متادیتا: خاموش — فقط انتقال فایل</string>
+    <string name="qr_hint">گوشی گیرنده این QR را اسکن کند</string>
+    <string name="server_address_hint">آدرس IP و پورت</string>
+    <string name="wifi_direct_devices">دستگاه‌های Wi-Fi Direct</string>
+    <string name="stats_format">ارسال‌شده: %1$s\nدریافت‌شده: %2$s\nتعداد انتقال: %3$d</string>
+    <string name="language_restart_hint">پس از ذخیره، زبان اعمال می‌شود</string>
+    <string name="tile_receive">نقل نو — دریافت</string>
+    <string name="security_notes_title">نکات امنیتی رمزنگاری</string>
+    <string name="security_notes_body">نقل نو داده را روی سرور ابری نگه نمی‌دارد.
+
+• فایل کوچک: AES‑256‑GCM (با احراز یکپارچگی)
+• فایل بزرگ: AES‑256‑CTR به‌همراه HMAC‑SHA256
+• استخراج کلید: PBKDF2 با ۲۰۰٬۰۰۰ دور
+• هر فایل salt و IV تصادفی جدا دارد
+• PIN گاوصندوق به‌صورت هش ذخیره می‌شود، نه متن خام
+• حذف متادیتا جدا از رمزنگاری است و ردیابی GPS را کم می‌کند
+• PIN را در چت عمومی نفرستید</string>
+    <string name="pin_too_short">رمز باید حداقل ۴ کاراکتر باشد</string>
+    <string name="tools">جعبه ابزار</string>
+    <string name="tools_title">جعبه ابزار (مولتی‌ابزار)</string>
+    <string name="tools_transfer">انتقال</string>
+    <string name="tools_clean">پاک‌سازی</string>
+    <string name="tools_security">امنیت</string>
+    <string name="tools_qr">QR</string>
+    <string name="tool_meta_batch">حذف متادیتا (تکی / دسته‌ای)</string>
+    <string name="tool_pdf">ساخت PDF از عکس</string>
+    <string name="tool_lock">قفل / رمز فایل محلی</string>
+    <string name="tool_notes">یادداشت امن محلی</string>
+    <string name="tool_qr">ساخت و اسکن QR متن/لینک</string>
+    <string name="guide_title">راهنمای اتصال و نصب</string>
+    <string name="history">تاریخچه</string>
+    <string name="copy_address">کپی آدرس</string>
+    <string name="save_qr">ذخیره QR</string>
+    <string name="no_address">آدرسی نیست</string>
+    <string name="address_copied">آدرس کپی شد</string>
+    <string name="pick_file_first">اول فایل را انتخاب کنید</string>
+    <string name="processing">در حال پردازش…</string>
+    <string name="error_prefix">خطا: %1$s</string>
+    <string name="no_space">فضای کافی روی دستگاه نیست</string>
+    <string name="pdf_title">PDF از عکس</string>
+    <string name="pdf_hint">چند عکس انتخاب کنید؛ PDF با موتور داخلی اندروید ساخته می‌شود.</string>
+    <string name="pdf_pick">انتخاب عکس‌ها</string>
+    <string name="pdf_make">ساخت PDF</string>
+    <string name="pdf_none">عکسی انتخاب نشده</string>
+    <string name="pdf_count">%1$d عکس</string>
+    <string name="pdf_done">PDF آماده است</string>
+    <string name="file_lock_title">قفل فایل</string>
+    <string name="file_lock_hint">فایل را با PIN محلی رمز کنید. روی خود گوشی می‌ماند.</string>
+    <string name="encrypt_save">رمزگذاری و ذخیره</string>
+    <string name="decrypt">رمزگشایی</string>
+    <string name="pick_file">انتخاب فایل</string>
+    <string name="no_file_selected">فایلی انتخاب نشده</string>
+    <string name="notes_title">یادداشت امن</string>
+    <string name="notes_hint">متن روی گوشی با PIN ذخیره می‌شود (بدون کلود).</string>
+    <string name="notes_save">ذخیره رمزشده</string>
+    <string name="notes_load">بارگذاری</string>
+    <string name="qr_tools_title">ابزار QR</string>
+    <string name="qr_text_hint">متن یا لینک</string>
+    <string name="qr_make">ساخت QR</string>
+    <string name="qr_scan">اسکن QR</string>
+    <string name="default_download_folder">پیش‌فرض: پوشه اپ</string>
+    <string name="onboarding_next">بعدی</string>
+    <string name="onboarding_skip">رد کردن</string>
+    <string name="onboarding_start">ورود به برنامه</string>
+    <string name="onboarding_title_1">خوش آمدید به نقل نو</string>
+    <string name="onboarding_body_1">انتقال فایل بین گوشی‌ها بدون اینترنت، بدون حساب و بدون سرور ابری.</string>
+    <string name="onboarding_title_2">اتصال در ۳ قدم</string>
+    <string name="onboarding_body_2">۱) فرستنده هات‌اسپات را روشن کند\n۲) گیرنده به همان هات‌اسپات وصل شود\n۳) QR را اسکن کنید یا آدرس را وارد کنید</string>
+    <string name="onboarding_title_3">حریم خصوصی</string>
+    <string name="onboarding_body_3">می‌توانید متادیتای عکس و ویدیو را پاک کنید و در صورت تمایل برای فایل رمز بگذارید.</string>
+    <string name="onboarding_title_4">فایل بزرگ</string>
+    <string name="onboarding_body_4">برای فایل‌های حجیم، PIN را خاموش کنید، از هات‌اسپات استفاده کنید و فضای کافی روی گیرنده بگذارید.</string>
+    <string name="onboarding_title_5">آماده شروع</string>
+    <string name="onboarding_body_5">از صفحه اصلی «ارسال» یا «دریافت» را بزنید. راهنما همیشه در دسترس است.</string>
+    <string name="notification_channel">نقل نو</string>
+    <string name="notification_stop">توقف</string>
+    <string name="server_running">سرور فعال</string>
+
+    <string name="planner_title">تقویم و برنامه‌ریزی</string>
+    <string name="pick_date">انتخاب تاریخ</string>
+    <string name="add_event">افزودن برنامه</string>
+    <string name="edit_event">ویرایش برنامه</string>
+    <string name="event_title">عنوان</string>
+    <string name="event_note">توضیح</string>
+    <string name="event_time">ساعت</string>
+    <string name="enable_alarm">یادآوری / آلارم</string>
+    <string name="alarm_set">آلارم تنظیم شد</string>
+    <string name="delete_confirm">حذف شود؟</string>
+    <string name="notes_list_title">یادداشت‌ها</string>
+    <string name="add_note">یادداشت جدید</string>
+    <string name="edit_note">ویرایش یادداشت</string>
+    <string name="note_title">عنوان یادداشت</string>
+    <string name="note_body">متن</string>
+    <string name="weather_title">هواشناسی</string>
+    <string name="weather_hint">برای این بخش اینترنت لازم است (Open-Meteo، بدون کلید API).</string>
+    <string name="weather_city">نام شهر</string>
+    <string name="weather_fetch">دریافت آب‌وهوا</string>
+    <string name="weather_not_found">شهر پیدا نشد</string>
+    <string name="weather_error">خطا: %1$s</string>
+    <string name="reminders_channel">یادآوری‌های نقل نو</string>
+    <string name="tools_life">زندگی روزانه</string>
+    <string name="tool_planner">تقویم، برنامه و آلارم</string>
+    <string name="tool_notes_list">یادداشت‌ها</string>
+    <string name="tool_weather">هواشناسی</string>
+
+
+    <string name="storage_title">مدیریت حافظه</string>
+    <string name="storage_refresh">بروزرسانی وضعیت</string>
+    <string name="storage_clear_cache">پاک کردن کش اپ</string>
+    <string name="storage_clear_temp">پاک کردن فایل‌های موقت انتقال</string>
+    <string name="storage_free">فضای آزاد: %1$s از %2$s</string>
+    <string name="storage_cache">کش اپ: %1$s</string>
+    <string name="storage_temp">موقت انتقال: %1$s</string>
+    <string name="storage_hint">پاک کردن کش و فایل موقت فضای ذخیره را آزاد می‌کند. عکس‌ها و اسناد شخصی شما حذف نمی‌شوند.</string>
+    <string name="storage_done">انجام شد</string>
+    <string name="safebox_title">گاوصندوق امن</string>
+    <string name="safebox_hint">فایل‌ها با PIN روی خود گوشی رمز می‌شوند.
+PIN به‌صورت هش ذخیره می‌شود. اگر فراموش شود، بازیابی ممکن نیست.</string>
+    <string name="safebox_unlock">باز کردن با PIN</string>
+    <string name="safebox_add">افزودن فایل به گاوصندوق</string>
+    <string name="safebox_need_pin">ابتدا با PIN باز کنید</string>
+    <string name="safebox_pin_set">PIN ذخیره شد</string>
+    <string name="safebox_wrong">PIN اشتباه است</string>
+    <string name="safebox_locked">قفل است — PIN را وارد کنید</string>
+    <string name="music_title">پخش موسیقی</string>
+    <string name="music_hint">یک فایل صوتی انتخاب کنید</string>
+    <string name="music_pick">انتخاب آهنگ</string>
+    <string name="music_play">پخش</string>
+    <string name="music_pause">توقف موقت</string>
+    <string name="music_stop">توقف</string>
+    <string name="video_title">پخش ویدیو</string>
+    <string name="video_pick">انتخاب ویدیو</string>
+    <string name="preview_title">پیش‌نمایش فایل</string>
+    <string name="preview_pick">انتخاب فایل</string>
+    <string name="preview_hint">متن، تصویر و PDF را همین‌جا ببینید. فایل‌های Word و Excel با برنامه سیستم باز می‌شوند.</string>
+    <string name="preview_pdf_pages">PDF — %1$d صفحه (پیش‌نمایش صفحه اول)</string>
+    <string name="preview_external">با برنامه خارجی باز شد</string>
+    <string name="preview_unsupported">این نوع فایل پشتیبانی داخلی ندارد</string>
+    <string name="downloader_title">دانلود از لینک</string>
+    <string name="downloader_hint">فقط لینک مستقیم فایل رسانه (mp4/jpg/…). لینک صفحهٔ اینستاگرام/واتساپ معمولاً کار نمی‌کند مگر خروجی مستقیم باشد.</string>
+    <string name="downloader_url">آدرس مستقیم</string>
+    <string name="downloader_go">دانلود</string>
+    <string name="downloader_bad_url">آدرس http/https معتبر وارد کنید</string>
+    <string name="downloader_saved">ذخیره شد:
+%1$s</string>
+    <string name="tools_media">رسانه و فایل</string>
+    <string name="tool_storage">مدیریت حافظه</string>
+    <string name="tool_safebox">گاوصندوق امن</string>
+    <string name="tool_music">پخش‌کننده موسیقی</string>
+    <string name="tool_video">پخش‌کننده ویدیو</string>
+    <string name="tool_preview">پیش‌نمایش فایل</string>
+    <string name="tool_downloader">دانلود از لینک مستقیم</string>
+
+
+    <string name="pin_strength_weak">رمز ضعیف — حداقل ۸ کاراکتر و ترکیب حرف و عدد</string>
+    <string name="pin_strength_fair">رمز متوسط — بهتر است نماد هم اضافه کنید</string>
+    <string name="pin_strength_good">رمز خوب</string>
+    <string name="avatar_saved">تصویر ذخیره شد</string>
+    <string name="download_folder_default">پیش‌فرض: پوشه اپ</string>
+
+    <string name="share_clipboard">افزودن متن کلیپ‌بورد به انتقال</string>
+    <string name="clipboard_empty">کلیپ‌بورد خالی است</string>
+    <string name="clipboard_ready">متن آمادهٔ ارسال است</string>
+    <string name="pairing_code_hint">کد ۶ رقمی</string>
+    <string name="connect_with_code">اتصال با کد</string>
+    <string name="guest_mode_10min">حالت مهمان ۱۰ دقیقه‌ای</string>
+    <string name="guest_mode_on">حالت مهمان تا ۱۰ دقیقه فعال شد</string>
+    <string name="scanning_lan">در حال جست‌وجوی شبکه محلی…</string>
+    <string name="no_peers">دستگاهی پیدا نشد — فرستنده باید سرور را روشن کند</string>
+    <string name="peers_found">%1$d دستگاه پیدا شد</string>
+    <string name="looking_for_code">در حال یافتن کد…</string>
+    <string name="code_not_found">کد پیدا نشد — همان وای‌فای/هات‌اسپات؟</string>
+    <string name="meta_report_title">گزارش حریم خصوصی</string>
+    <string name="meta_report_body">حذف متادیتا: %1$s\nرمز انتقال: %2$s\nکد اتصال: %3$s</string>
+
+    <string name="tool_remote_pc">کنترل ریموت PC</string>
+    <string name="remote_pc_title">کنترل ریموت ویندوز</string>
+    <string name="remote_pc_hint">اول روی کامپیوتر فایل pc-agent را اجرا کنید (ویندوز ۷ تا ۱۱). گوشی و PC روی یک شبکه باشند.</string>
+    <string name="remote_pc_host">آدرس PC مثلاً 192.168.1.5:8765</string>
+    <string name="remote_pc_connect">اتصال و نمایش صفحه</string>
+    <string name="remote_pc_stop">قطع</string>
+    <string name="remote_pc_connecting">در حال اتصال…</string>
+    <string name="remote_pc_connected">متصل به %1$s — صفحه %2$d×%3$d — لمس = موس</string>
+    <string name="remote_pc_error">خطا: %1$s</string>
+    <string name="remote_pc_type">تایپ روی PC</string>
+    <string name="multi_peer_hint">چند نفر هم‌زمان می‌توانند از همین سرور دانلود کنند (HTTP موازی).</string>
+    <string name="udp_send_title">ارسال UDP</string>
+    <string name="udp_recv_title">دریافت UDP</string>
+    <string name="udp_hint">انتقال سریع روی LAN با پروتکل NAGU (تکه + ACK). گیرنده باید «گوش دادن» را زده باشد.</string>
+    <string name="udp_target_ip">IP گیرنده (مثلاً 192.168.43.1)</string>
+    <string name="udp_send_go">ارسال با UDP</string>
+    <string name="udp_need_ip_file">IP و فایل را مشخص کنید</string>
+    <string name="udp_file_picked">فایل انتخاب شد</string>
+    <string name="udp_send_done">ارسال UDP تمام شد</string>
+    <string name="udp_error">خطای UDP: %1$s</string>
+    <string name="udp_recv_hint">روی پورت %1$d گوش می‌دهد. فرستنده IP این گوشی را بزند.</string>
+    <string name="udp_listen">شروع / توقف گوش‌دادن</string>
+    <string name="udp_idle">آماده — گوش نمی‌دهد</string>
+    <string name="udp_listening">در حال گوش‌دادن روی پورت %1$d…</string>
+    <string name="udp_saved">ذخیره شد:
+%1$s</string>
+    <string name="pick_files_short">انتخاب فایل</string>
+    <string name="tool_udp_send">ارسال فایل UDP</string>
+    <string name="tool_udp_recv">دریافت فایل UDP</string>
+
+    <string name="camera_permission_needed">برای اسکن QR اجازهٔ دوربین لازم است</string>
+    <string name="qr_scan_prompt">کد QR نقل نو را داخل کادر بگیرید</string>
+    <string name="qr_naghl_detected">آدرس نقل نو: %1$s</string>
+    <string name="qr_enter_text">متن را وارد کنید</string>
+    <string name="qr_created">QR ساخته شد</string>
+    <string name="tool_qr">ساخت و اسکن QR</string>
+
+    <string name="yes">بله</string>
+    <string name="no">خیر</string>
+    <string name="ok">تأیید</string>
+    <string name="cancel">لغو</string>
+    <string name="stopped">متوقف شد</string>
+    <string name="enter_address_or_qr">آدرس را وارد کنید یا QR را اسکن کنید</string>
+    <string name="invalid_qr">QR معتبر نقل نو نیست</string>
+    <string name="qr_empty">کدی خوانده نشد</string>
+    <string name="list_files_first">اول لیست فایل را بگیرید</string>
+    <string name="saved_ok">ذخیره شد</string>
+    <string name="toast_no_files_in_folder">فایلی در پوشه نبود</string>
+    <string name="toast_zipping">در حال فشرده‌سازی…</string>
+    <string name="toast_zip_ready">ZIP آماده شد</string>
+    <string name="toast_zip_fail">ساخت ZIP ناموفق</string>
+    <string name="toast_files_from_folder">%1$d فایل از پوشه</string>
+    <string name="toast_files_selected">%1$d فایل انتخاب شد</string>
+    <string name="toast_no_address">آدرسی نیست</string>
+    <string name="toast_copied">کپی شد: %1$s</string>
+    <string name="toast_shared_received">%1$d فایل از اشتراک‌گذاری دریافت شد</string>
+    <string name="toast_pick_files_first">ابتدا فایل انتخاب کنید</string>
+    <string name="toast_wifi_direct_creating">گروه Wi-Fi Direct در حال ساخت…</string>
+    <string name="toast_server_started">سرور شروع شد</string>
+    <string name="toast_error">خطا: %1$s</string>
+    <string name="toast_qr_not_ready">QR آماده نیست</string>
+    <string name="toast_qr_saved">QR در گالری ذخیره شد</string>
+    <string name="toast_save_fail">ذخیره ناموفق: %1$s</string>
+    <string name="toast_files_count">%1$d فایل</string>
+    <string name="status_server_running_hotspot">هات‌اسپات روشن است — گیرنده به همین هات‌اسپات وصل شود و QR را اسکن کند</string>
+    <string name="status_server_running_lan">سرور فعال است — دستگاه دیگر را به همین شبکه وصل کنید</string>
+    <string name="label_address_qr">آدرس: http://%1$s
+(یا QR را اسکن کنید)</string>
+    <string name="toast_ip_not_found">IP پیدا نشد. هات‌اسپات را روشن کنید یا Wi-Fi Direct را فعال کنید.</string>
+    <string name="toast_large_file_hint">حجم حدود %.1f گیگ — PIN را خاموش کنید و از هات‌اسپات استفاده کنید</string>
+    <string name="tool_speed">تست سرعت LAN</string>
+    <string name="speed_hint">آدرس سرور نقل نو را وارد کنید (مثلاً 192.168.43.1:8080). هر دو دستگاه باید روی یک شبکه باشند.</string>
+    <string name="speed_run">شروع تست</string>
+    <string name="speed_running">در حال اندازه‌گیری…</string>
+    <string name="speed_latency">تأخیر میانگین: %1$d ms (حداقل %2$d ms)</string>
+    <string name="speed_throughput">نمونه توان: %1$s (حجم نمونه %2$d بایت)</string>
+    <string name="speed_note">این تست سبک است؛ سرعت فایل واقعی معمولاً بالاتر است.</string>
+    <string name="status_complete">کامل شد</string>
+    <string name="clients_connected">کلاینت فعال: %1$d</string>
+    <string name="file_manager_title">مدیریت فایل</string>
+    <string name="file_manager_hint">دسته‌بندی رسانه و فایل‌های دستگاه</string>
+    <string name="file_manager_count">%1$d مورد</string>
+    <string name="fm_images">عکس</string>
+    <string name="fm_video">ویدیو</string>
+    <string name="fm_audio">موسیقی</string>
+    <string name="fm_apk">اپ (APK)</string>
+    <string name="fm_docs">اسناد</string>
+    <string name="fm_downloads">دانلودها</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="dup_title">حذف عکس تکراری</string>
+    <string name="dup_hint">عکس‌های هم‌اندازه با اثرانگشت یکسان پیدا می‌شوند. اولین فایل هر گروه نگه داشته می‌شود.</string>
+    <string name="dup_scan">اسکن تکراری‌ها</string>
+    <string name="dup_delete_extras">حذف نسخه‌های اضافه</string>
+    <string name="dup_scanning">در حال اسکن…</string>
+    <string name="dup_result">%1$d گروه · %2$d فایل اضافه</string>
+    <string name="dup_group">%1$d فایل · %2$s</string>
+    <string name="dup_deleted">%1$d فایل حذف شد</string>
+    <string name="compress_title">فشرده‌سازی ویدیو</string>
+    <string name="compress_hint">با FFmpeg (H.264). عدد CRF بالاتر = حجم کمتر و کیفیت کمتر.</string>
+    <string name="compress_pick">انتخاب ویدیو</string>
+    <string name="compress_quality">کیفیت (CRF ۱۸–۳۶)</string>
+    <string name="compress_run">شروع فشرده‌سازی</string>
+    <string name="compress_running">در حال فشرده‌سازی…</string>
+    <string name="compress_done">آماده: %1$s — %2$s</string>
+    <string name="compress_fail">فشرده‌سازی ناموفق (FFmpeg)</string>
+    <string name="pdf_to_images_done">%1$d صفحه به تصویر تبدیل شد</string>
+    <string name="music_pick_hint">چند فایل صوتی انتخاب کنید (پلی‌لیست)</string>
+    <string name="music_eq">اکولایزر ساده</string>
+    <string name="video_pick_hint">چند ویدیو برای پخش پشت‌سرهم</string>
+    <string name="tool_file_manager">مدیریت فایل</string>
+    <string name="tool_duplicates">عکس تکراری</string>
+    <string name="tool_compress">فشرده‌سازی ویدیو</string>
+    <string name="download_paused">دانلود متوقف شد — فایل ناقص نگه داشته شد</string>
+    <string name="download_resume">ادامه دانلود</string>
+    <string name="download_interrupted">قطع شد: %1$s — می‌توانید ادامه دهید</string>
+    <string name="download_can_resume">اتصال قطع شد. فایل معیوب نیست؛ «ادامه دانلود» را بزنید</string>
+    <string name="radar_title">نزدیک من (رادار)</string>
+    <string name="radar_hint">دستگاه‌های نقل نو در همین شبکه به‌صورت خودکار پیدا می‌شوند. روی مورد بزنید تا وصل شوید.</string>
+    <string name="radar_scanning">در حال جستجوی نزدیک…</string>
+    <string name="radar_found">%1$d دستگاه پیدا شد</string>
+    <string name="radar_rescan">جستجوی دوباره</string>
+    <string name="pdf_to_word_title">PDF به ورد</string>
+    <string name="pdf_to_word_hint">هر صفحه PDF به‌صورت تصویر داخل فایل .doc (سازگار با Word) ذخیره می‌شود.</string>
+    <string name="pdf_to_word_pick">انتخاب PDF</string>
+    <string name="pdf_to_word_running">در حال تبدیل…</string>
+    <string name="pdf_to_word_done">ذخیره شد:
+%1$s</string>
+    <string name="tool_radar">رادار نزدیک من</string>
+    <string name="tool_pdf_word">PDF به ورد</string>
+    <string name="pdf_to_word_ocr_hint">متن صفحات با OCR روی دستگاه خوانده می‌شود و فایل ورد قابل‌ویرایش (.doc) + متن خام (.txt) ساخته می‌شود. برای انگلیسی بهترین دقت را دارد؛ فارسی/عربی ممکن است ناقص باشد.</string>
+    <string name="pdf_to_word_page_progress">صفحه %1$d از %2$d — OCR…</string>
+    <string name="pdf_to_word_empty_page">[صفحه %1$d: متنی تشخیص داده نشد]</string>
+    <string name="pdf_to_word_page_header">صفحه %1$d</string>
+    <string name="pdf_to_word_ocr_done">OCR کامل شد
+صفحات: %1$d · کاراکتر: %2$d
+ورد:
+%3$s
+متن:
+%4$s</string>
+    <string name="fm_search">جستجو در نام یا مسیر…</string>
+    <string name="storage_clear_strip">پاک‌سازی کش متادیتا/موقت</string>
+    <string name="storage_cleared_n">%1$d فایل پاک شد</string>
+    <string name="pdf_to_word_ocr_hint_v2">برای فارسی و عربی از موتور Tesseract (fas/ara) استفاده می‌شود. بار اول مدل زبانی دانلود می‌شود (اینترنت لازم است). خروجی: فایل ورد قابل‌ویرایش + متن خام.</string>
+    <string name="pdf_ocr_lang">زبان سند</string>
+    <string name="pdf_lang_fa">فارسی</string>
+    <string name="pdf_lang_ar">عربی</string>
+    <string name="pdf_lang_fa_ar">فارسی+عربی</string>
+    <string name="pdf_lang_en">انگلیسی</string>
+    <string name="pdf_lang_all">همه</string>
+    <string name="pdf_ocr_preparing">آماده‌سازی مدل OCR…</string>
+    <string name="pdf_ocr_model_fail">دانلود مدل ناموفق: %1$s</string>
+    <string name="pdf_ocr_need_net">برای اولین بار به اینترنت نیاز است تا مدل فارسی/عربی دانلود شود</string>
+    <string name="translate_title">ترجمه (Google Translate)</string>
+    <string name="translate_hint">متن یا فایل را وارد کنید؛ ترجمه از سرویس Google Translate گرفته می‌شود (نیاز به اینترنت).</string>
+    <string name="translate_source">متن مبدأ</string>
+    <string name="translate_source_hint">اینجا بنویسید یا از فایل/کلیپ‌بورد…</string>
+    <string name="translate_result">ترجمه</string>
+    <string name="translate_result_hint">نتیجه اینجا نمایش داده می‌شود</string>
+    <string name="translate_run">ترجمه کن</string>
+    <string name="translate_from_file">از فایل</string>
+    <string name="translate_clear">پاک کردن</string>
+    <string name="translate_paste">چسباندن</string>
+    <string name="translate_copy">کپی ترجمه</string>
+    <string name="translate_empty">متنی نیست</string>
+    <string name="translate_working">در حال ارسال به Google Translate…</string>
+    <string name="translate_done">ترجمه آماده است</string>
+    <string name="translate_detected">زبان تشخیص‌داده‌شده: %1$s</string>
+    <string name="translate_error">خطا: %1$s</string>
+    <string name="translate_same_lang">زبان مبدأ و مقصد یکسان است</string>
+    <string name="translate_swap_auto">برای جابه‌جایی، زبان مبدأ را از «خودکار» خارج کنید</string>
+    <string name="translate_file_empty">فایل متنی خالی یا ناخوانا</string>
+    <string name="translate_file_loaded">فایل بارگذاری شد (%1$d کاراکتر)</string>
+    <string name="translate_clip_empty">کلیپ‌بورد خالی است</string>
+    <string name="translate_copied">کپی شد</string>
+    <string name="tr_lang_auto">تشخیص خودکار</string>
+    <string name="tr_lang_fa">فارسی</string>
+    <string name="tr_lang_ar">عربی</string>
+    <string name="tr_lang_en">انگلیسی</string>
+    <string name="tr_lang_zh">چینی</string>
+    <string name="tr_lang_tr">ترکی</string>
+    <string name="tr_lang_de">آلمانی</string>
+    <string name="tr_lang_fr">فرانسوی</string>
+    <string name="tr_lang_es">اسپانیایی</string>
+    <string name="tr_lang_ru">روسی</string>
+    <string name="tr_lang_hi">هندی</string>
+    <string name="tr_lang_ur">اردو</string>
+    <string name="tool_translate">ترجمه Google</string>
+    <string name="translate_save">ذخیره در فایل</string>
+    <string name="translate_share">اشتراک‌گذاری</string>
+    <string name="translate_saved">ذخیره شد:
+%1$s</string>
+    <string name="translate_no_net">اینترنت در دسترس نیست</string>
+    <string name="translate_timeout">زمان اتصال تمام شد — دوباره تلاش کنید</string>
+    <string name="folder_pick_title">پوشه: %1$d فایل</string>
+    <string name="folder_pick_message">ارسال جداگانه یا یک فایل ZIP؟</string>
+    <string name="folder_pick_zip">ZIP یک‌جا</string>
+    <string name="folder_pick_separate">جداگانه</string>
+    <string name="notif_transfer_body">%1$s · کد %2$s</string>
+    <string name="notif_transfer_big">سرور فعال است
+آدرس: %1$s
+کد جفت‌سازی: %2$s
+گیرنده می‌تواند با QR یا کد وصل شود.</string>
+    <string name="history_clear">پاک کردن تاریخچه</string>
+    <string name="history_cleared">تاریخچه پاک شد</string>
+    <string name="history_empty">هنوز انتقالی ثبت نشده</string>
+    <string name="history_received">دریافت</string>
+    <string name="history_sent">ارسال</string>
+    <string name="pdf_no_images">عکسی انتخاب نشده</string>
+    <string name="pdf_images_count">%1$d عکس</string>
+    <string name="pdf_building">در حال ساخت PDF…</string>
+    <string name="pdf_saved">ذخیره شد:
+%1$s</string>
+    <string name="pdf_ready">PDF آماده است</string>
+    <string name="udp_progress">%1$d%% · %2$d KB</string>
+    <string name="udp_peer_ip">IP گیرنده</string>
+    <string name="udp_pick_file">انتخاب فایل</string>
+    <string name="udp_send">ارسال UDP</string>
+    <string name="privacy_body"><![CDATA[سیاست حریم خصوصی — نقل نو
+
+۱. بدون حساب کاربری
+برای استفاده نیازی به ثبت‌نام نیست.
+
+۲. بدون سرور ابری برای انتقال اصلی
+فایل فقط بین دستگاه شما و گیرنده روی شبکه محلی جابه‌جا می‌شود.
+
+۳. مجوزها
+دوربین (QR)، حافظه/رسانه، نزدیک‌یابی برای Wi-Fi Direct، اعلان وضعیت سرور، اینترنت فقط برای ترجمه و آب‌وهوا.
+
+۴. متادیتا
+در صورت فعال بودن، روی خود دستگاه حذف می‌شود و به سرور ارسال نمی‌گردد.
+
+۵. آمار و تاریخچه
+فقط محلی روی گوشی ذخیره می‌شود و قابل پاک‌سازی است.
+
+۶. رمزنگاری اختیاری
+با PIN انتقال، محتویات با AES روی دستگاه رمز می‌شود.
+
+توسعه‌دهنده: مهدی طریری — mahditariri@gmail.com]]></string>
+    <string name="badge_offline">آفلاین</string>
+    <string name="status_connecting">در حال اتصال…</string>
+    <string name="status_searching_peers">جستجوی دستگاه‌های نزدیک…</string>
+    <string name="status_qr_ok">QR تایید شد%1$s — در حال اتصال…</string>
+    <string name="status_connect_to">اتصال به %1$s…</string>
+    <string name="toast_pick_file_first">اول فایل را انتخاب کنید</string>
+    <string name="toast_pin_min4">PIN حداقل ۴ کاراکتر</string>
+    <string name="status_processing">در حال پردازش…</string>
+    <string name="status_done">تمام شد</string>
+    <string name="meta_selected_count">%1$d فایل انتخاب شد</string>
+    <string name="meta_processing_count">در حال پردازش %1$d فایل…</string>
+    <string name="log_viewer_title">لاگ سیستم</string>
+    <string name="log_file_enable">ذخیره در فایل</string>
+    <string name="log_refresh">بروز</string>
+    <string name="log_clear">پاک</string>
+    <string name="log_copy">کپی</string>
+    <string name="log_share">اشتراک</string>
+    <string name="log_copied">لاگ کپی شد</string>
+    <string name="log_empty">هنوز لاگی ثبت نشده</string>
+    <string name="tool_logs">لاگ و عیب‌یابی</string>
+    <string name="translate_progress">ترجمه بخش %1$d از %2$d…</string>
+</resources>
