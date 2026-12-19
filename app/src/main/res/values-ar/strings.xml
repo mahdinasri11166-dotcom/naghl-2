@@ -97,7 +97,6 @@
     <string name="tool_pdf">PDF من الصور</string>
     <string name="tool_lock">قفل / تشفير ملف محلي</string>
     <string name="tool_notes">ملاحظات آمنة محلية</string>
-    <string name="tool_qr">إنشاء ومسح QR نص/رابط</string>
     <string name="guide_title">دليل الاتصال والتثبيت</string>
     <string name="history">السجل</string>
     <string name="copy_address">نسخ العنوان</string>
