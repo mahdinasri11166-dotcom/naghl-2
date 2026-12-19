@@ -96,7 +96,6 @@ License: MIT</string>
     <string name="tool_pdf">Photos to PDF</string>
     <string name="tool_lock">Local file lock / encrypt</string>
     <string name="tool_notes">Secure local notes</string>
-    <string name="tool_qr">Create and scan text/link QR</string>
     <string name="guide_title">Connection and install guide</string>
     <string name="history">History</string>
     <string name="copy_address">Copy address</string>
@@ -500,6 +499,6 @@ Developer: Mahdi Tariri — mahditariri@gmail.com]]></string>
     <string name="log_share">Share</string>
     <string name="log_copied">Log copied</string>
     <string name="log_empty">No log entries yet</string>
-    <string name="tool_logs">Logs & debug</string>
+    <string name="tool_logs">Logs &amp; debug</string>
     <string name="translate_progress">Translating part %1$d of %2$d…</string>
 </resources>
